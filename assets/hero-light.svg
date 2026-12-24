@@ -1,100 +1,115 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="296" viewBox="0 0 900 296" fill="none">
   <defs>
-    <clipPath id="hero-clip">
-      <rect x="4" y="4" width="892" height="262" rx="36"/>
+    <clipPath id="left-card-clip">
+      <rect x="4" y="4" width="582" height="288" rx="38"/>
     </clipPath>
+    <clipPath id="wave-clip-hero">
+      <rect x="44" y="144" width="210" height="16"/>
+    </clipPath>
+    <clipPath id="wave-clip-mini">
+      <rect x="626" y="236" width="136" height="16"/>
+    </clipPath>
+    <linearGradient id="hero-glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E9DDFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F4EEF9" stop-opacity="0"/>
+    </linearGradient>
     <style>
-      .title { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 56px; font-weight: 800; letter-spacing: -2px; fill: #1D1B20; }
-      .sub { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 18px; font-weight: 500; fill: #49454F; }
-      .badge-txt { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.9px; }
-      .chip-txt { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 13.5px; font-weight: 600; }
-      .mono-txt { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace; font-size: 13px; font-weight: 600; }
-      @keyframes spinSlow {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
-      }
-      @keyframes spinRev {
-        from { transform: rotate(360deg); }
-        to { transform: rotate(0deg); }
-      }
-      @keyframes pulseDot {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.35; }
-      }
-      .cookie-spin { animation: spinSlow 42s linear infinite; }
-      .clover-spin { animation: spinRev 34s linear infinite; }
-      .dot-pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+      .title { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 60px; font-weight: 800; letter-spacing: -2.4px; fill: #1D1B22; }
+      .sub { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 17.5px; font-weight: 500; fill: #49454F; }
+      .kicker { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 11.5px; font-weight: 800; letter-spacing: 1px; }
+      .pill-t { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 13.5px; font-weight: 700; }
+      .w-title { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 18px; font-weight: 800; letter-spacing: -0.3px; }
+      .w-sub { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 12.5px; font-weight: 600; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace; font-size: 17px; font-weight: 700; }
+      @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes slideWave { from { transform: translateX(0px); } to { transform: translateX(-26px); } }
+      @keyframes slideWaveMini { from { transform: translateX(0px); } to { transform: translateX(-22px); } }
+      @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+      .spin { animation: spinSlow 36s linear infinite; }
+      .wave-anim { animation: slideWave 2.4s linear infinite; }
+      .wave-mini-anim { animation: slideWaveMini 2s linear infinite; }
+      .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
     </style>
   </defs>
 
-  <!-- Base M3 Surface Container -->
-  <rect x="4" y="4" width="892" height="262" rx="36" fill="#F3EDF7" stroke="#CAC4D0" stroke-opacity="0.35" stroke-width="1.5"/>
-
-  <g clip-path="url(#hero-clip)">
-    <!-- Soft background organic accent blob -->
-    <circle cx="820" cy="40" r="140" fill="#EADDFF" opacity="0.28"/>
-    <circle cx="650" cy="260" r="110" fill="#B7F3DF" opacity="0.28"/>
-
-    <!-- Expressive Right-Side Geometric Composition -->
-    <g transform="translate(742, 138)">
-      <g class="cookie-spin">
-        <path d="M 91.50 0.00 L 91.00 2.38 L 89.56 4.69 L 87.31 6.87 L 84.47 8.88 L 81.30 10.70 L 78.09 12.37 L 75.14 13.93 L 72.69 15.45 L 70.95 17.03 L 70.03 18.76 L 69.96 20.72 L 70.68 22.96 L 72.03 25.51 L 73.81 28.33 L 75.76 31.38 L 77.59 34.55 L 79.05 37.71 L 79.91 40.72 L 80.00 43.44 L 79.24 45.75 L 77.62 47.57 L 75.22 48.85 L 72.18 49.61 L 68.71 49.92 L 65.05 49.92 L 61.44 49.76 L 58.11 49.63 L 55.23 49.73 L 52.93 50.23 L 51.27 51.27 L 50.23 52.93 L 49.73 55.23 L 49.63 58.11 L 49.76 61.44 L 49.92 65.05 L 49.92 68.71 L 49.61 72.18 L 48.85 75.22 L 47.57 77.62 L 45.75 79.24 L 43.44 80.00 L 40.72 79.91 L 37.71 79.05 L 34.55 77.59 L 31.38 75.76 L 28.33 73.81 L 25.51 72.03 L 22.96 70.68 L 20.72 69.96 L 18.76 70.03 L 17.03 70.95 L 15.45 72.69 L 13.93 75.14 L 12.37 78.09 L 10.70 81.30 L 8.88 84.47 L 6.87 87.31 L 4.69 89.56 L 2.38 91.00 L 0.00 91.50 L -2.38 91.00 L -4.69 89.56 L -6.87 87.31 L -8.88 84.47 L -10.70 81.30 L -12.37 78.09 L -13.93 75.14 L -15.45 72.69 L -17.03 70.95 L -18.76 70.03 L -20.72 69.96 L -22.96 70.68 L -25.51 72.03 L -28.33 73.81 L -31.38 75.76 L -34.55 77.59 L -37.71 79.05 L -40.72 79.91 L -43.44 80.00 L -45.75 79.24 L -47.57 77.62 L -48.85 75.22 L -49.61 72.18 L -49.92 68.71 L -49.92 65.05 L -49.76 61.44 L -49.63 58.11 L -49.73 55.23 L -50.23 52.93 L -51.27 51.27 L -52.93 50.23 L -55.23 49.73 L -58.11 49.63 L -61.44 49.76 L -65.05 49.92 L -68.71 49.92 L -72.18 49.61 L -75.22 48.85 L -77.62 47.57 L -79.24 45.75 L -80.00 43.44 L -79.91 40.72 L -79.05 37.71 L -77.59 34.55 L -75.76 31.38 L -73.81 28.33 L -72.03 25.51 L -70.68 22.96 L -69.96 20.72 L -70.03 18.76 L -70.95 17.03 L -72.69 15.45 L -75.14 13.93 L -78.09 12.37 L -81.30 10.70 L -84.47 8.88 L -87.31 6.87 L -89.56 4.69 L -91.00 2.38 L -91.50 0.00 L -91.00 -2.38 L -89.56 -4.69 L -87.31 -6.87 L -84.47 -8.88 L -81.30 -10.70 L -78.09 -12.37 L -75.14 -13.93 L -72.69 -15.45 L -70.95 -17.03 L -70.03 -18.76 L -69.96 -20.72 L -70.68 -22.96 L -72.03 -25.51 L -73.81 -28.33 L -75.76 -31.38 L -77.59 -34.55 L -79.05 -37.71 L -79.91 -40.72 L -80.00 -43.44 L -79.24 -45.75 L -77.62 -47.57 L -75.22 -48.85 L -72.18 -49.61 L -68.71 -49.92 L -65.05 -49.92 L -61.44 -49.76 L -58.11 -49.63 L -55.23 -49.73 L -52.93 -50.23 L -51.27 -51.27 L -50.23 -52.93 L -49.73 -55.23 L -49.63 -58.11 L -49.76 -61.44 L -49.92 -65.05 L -49.92 -68.71 L -49.61 -72.18 L -48.85 -75.22 L -47.57 -77.62 L -45.75 -79.24 L -43.44 -80.00 L -40.72 -79.91 L -37.71 -79.05 L -34.55 -77.59 L -31.38 -75.76 L -28.33 -73.81 L -25.51 -72.03 L -22.96 -70.68 L -20.72 -69.96 L -18.76 -70.03 L -17.03 -70.95 L -15.45 -72.69 L -13.93 -75.14 L -12.37 -78.09 L -10.70 -81.30 L -8.88 -84.47 L -6.87 -87.31 L -4.69 -89.56 L -2.38 -91.00 L -0.00 -91.50 L 2.38 -91.00 L 4.69 -89.56 L 6.87 -87.31 L 8.88 -84.47 L 10.70 -81.30 L 12.37 -78.09 L 13.93 -75.14 L 15.45 -72.69 L 17.03 -70.95 L 18.76 -70.03 L 20.72 -69.96 L 22.96 -70.68 L 25.51 -72.03 L 28.33 -73.81 L 31.38 -75.76 L 34.55 -77.59 L 37.71 -79.05 L 40.72 -79.91 L 43.44 -80.00 L 45.75 -79.24 L 47.57 -77.62 L 48.85 -75.22 L 49.61 -72.18 L 49.92 -68.71 L 49.92 -65.05 L 49.76 -61.44 L 49.63 -58.11 L 49.73 -55.23 L 50.23 -52.93 L 51.27 -51.27 L 52.93 -50.23 L 55.23 -49.73 L 58.11 -49.63 L 61.44 -49.76 L 65.05 -49.92 L 68.71 -49.92 L 72.18 -49.61 L 75.22 -48.85 L 77.62 -47.57 L 79.24 -45.75 L 80.00 -43.44 L 79.91 -40.72 L 79.05 -37.71 L 77.59 -34.55 L 75.76 -31.38 L 73.81 -28.33 L 72.03 -25.51 L 70.68 -22.96 L 69.96 -20.72 L 70.03 -18.76 L 70.95 -17.03 L 72.69 -15.45 L 75.14 -13.93 L 78.09 -12.37 L 81.30 -10.70 L 84.47 -8.88 L 87.31 -6.87 L 89.56 -4.69 L 91.00 -2.38 Z" fill="#EADDFF"/>
-      </g>
-      <!-- Stylized code + Android pill inside cookie -->
-      <rect x="-42" y="-22" width="84" height="44" rx="22" fill="#6750A4"/>
-      <text x="0" y="6" text-anchor="middle" class="mono-txt" fill="#FFFFFF" font-size="18">&lt;/&gt;</text>
-    </g>
-
-    <!-- Overlapping 4-leaf clover (Tertiary) -->
-    <g transform="translate(618, 78)">
-      <g class="clover-spin">
-        <path d="M 33.50 0.00 L 33.58 1.17 L 33.82 2.37 L 34.22 3.60 L 34.75 4.88 L 35.41 6.24 L 36.17 7.69 L 37.00 9.22 L 37.87 10.86 L 38.76 12.59 L 39.63 14.43 L 40.46 16.35 L 41.20 18.34 L 41.83 20.40 L 42.32 22.50 L 42.65 24.62 L 42.80 26.74 L 42.74 28.83 L 42.47 30.86 L 41.98 32.80 L 41.26 34.62 L 40.33 36.31 L 39.19 37.84 L 37.84 39.19 L 36.31 40.33 L 34.62 41.26 L 32.80 41.98 L 30.86 42.47 L 28.83 42.74 L 26.74 42.80 L 24.63 42.65 L 22.50 42.32 L 20.40 41.83 L 18.34 41.20 L 16.35 40.46 L 14.43 39.63 L 12.59 38.76 L 10.86 37.87 L 9.22 37.00 L 7.69 36.17 L 6.24 35.41 L 4.88 34.75 L 3.60 34.22 L 2.37 33.82 L 1.17 33.58 L 0.00 33.50 L -1.17 33.58 L -2.37 33.82 L -3.60 34.22 L -4.88 34.75 L -6.24 35.41 L -7.69 36.17 L -9.22 37.00 L -10.86 37.87 L -12.59 38.76 L -14.43 39.63 L -16.35 40.46 L -18.34 41.20 L -20.40 41.83 L -22.50 42.32 L -24.62 42.65 L -26.74 42.80 L -28.83 42.74 L -30.86 42.47 L -32.80 41.98 L -34.62 41.26 L -36.31 40.33 L -37.84 39.19 L -39.19 37.84 L -40.33 36.31 L -41.26 34.62 L -41.98 32.80 L -42.47 30.86 L -42.74 28.83 L -42.80 26.74 L -42.65 24.62 L -42.32 22.50 L -41.83 20.40 L -41.20 18.34 L -40.46 16.35 L -39.63 14.43 L -38.76 12.59 L -37.87 10.86 L -37.00 9.22 L -36.17 7.69 L -35.41 6.24 L -34.75 4.88 L -34.22 3.60 L -33.82 2.37 L -33.58 1.17 L -33.50 0.00 L -33.58 -1.17 L -33.82 -2.37 L -34.22 -3.60 L -34.75 -4.88 L -35.41 -6.24 L -36.17 -7.69 L -37.00 -9.22 L -37.87 -10.86 L -38.76 -12.59 L -39.63 -14.43 L -40.46 -16.35 L -41.20 -18.34 L -41.83 -20.40 L -42.32 -22.50 L -42.65 -24.63 L -42.80 -26.74 L -42.74 -28.83 L -42.47 -30.86 L -41.98 -32.80 L -41.26 -34.62 L -40.33 -36.31 L -39.19 -37.84 L -37.84 -39.19 L -36.31 -40.33 L -34.62 -41.26 L -32.80 -41.98 L -30.86 -42.47 L -28.83 -42.74 L -26.74 -42.80 L -24.63 -42.65 L -22.50 -42.32 L -20.40 -41.83 L -18.34 -41.20 L -16.35 -40.46 L -14.43 -39.63 L -12.59 -38.76 L -10.86 -37.87 L -9.22 -37.00 L -7.69 -36.17 L -6.24 -35.41 L -4.88 -34.75 L -3.60 -34.22 L -2.37 -33.82 L -1.17 -33.58 L -0.00 -33.50 L 1.17 -33.58 L 2.37 -33.82 L 3.60 -34.22 L 4.88 -34.75 L 6.24 -35.41 L 7.69 -36.17 L 9.22 -37.00 L 10.86 -37.87 L 12.59 -38.76 L 14.43 -39.63 L 16.35 -40.46 L 18.34 -41.20 L 20.40 -41.83 L 22.50 -42.32 L 24.63 -42.65 L 26.74 -42.80 L 28.83 -42.74 L 30.86 -42.47 L 32.80 -41.98 L 34.62 -41.26 L 36.31 -40.33 L 37.84 -39.19 L 39.19 -37.84 L 40.33 -36.31 L 41.26 -34.62 L 41.98 -32.80 L 42.47 -30.86 L 42.74 -28.83 L 42.80 -26.74 L 42.65 -24.63 L 42.32 -22.50 L 41.83 -20.40 L 41.20 -18.34 L 40.46 -16.35 L 39.63 -14.43 L 38.76 -12.59 L 37.87 -10.86 L 37.00 -9.22 L 36.17 -7.69 L 35.41 -6.24 L 34.75 -4.88 L 34.22 -3.60 L 33.82 -2.37 L 33.58 -1.17 Z" fill="#FFDAD5"/>
-      </g>
-      <!-- Pixel block motif for Minecraft -->
-      <rect x="-13" y="-13" width="12" height="12" rx="3" fill="#9C4235"/>
-      <rect x="1" y="-13" width="12" height="12" rx="3" fill="#9C4235" opacity="0.65"/>
-      <rect x="-13" y="1" width="12" height="12" rx="3" fill="#9C4235" opacity="0.65"/>
-      <rect x="1" y="1" width="12" height="12" rx="3" fill="#9C4235"/>
-    </g>
-
-    <!-- Expressive Secondary Pill Shape -->
-    <g transform="translate(632, 198)">
-      <rect x="-56" y="-22" width="112" height="44" rx="22" fill="#B7F3DF"/>
-      <circle cx="-30" cy="0" r="7" fill="#006B58"/>
-      <rect x="-14" y="-5" width="48" height="10" rx="5" fill="#002019" opacity="0.85"/>
-    </g>
-
-    <!-- Small 8-scallop accent -->
-    <g transform="translate(836, 212)">
-      <path d="M 26.50 0.00 L 26.39 0.69 L 26.08 1.37 L 25.56 2.01 L 24.87 2.61 L 24.04 3.17 L 23.10 3.66 L 22.09 4.09 L 21.06 4.48 L 20.04 4.81 L 19.08 5.11 L 18.21 5.39 L 17.46 5.67 L 16.86 5.97 L 16.43 6.31 L 16.17 6.70 L 16.08 7.16 L 16.15 7.70 L 16.36 8.34 L 16.69 9.06 L 17.10 9.87 L 17.57 10.77 L 18.06 11.73 L 18.52 12.73 L 18.92 13.75 L 19.24 14.76 L 19.44 15.74 L 19.50 16.65 L 19.40 17.47 L 19.15 18.17 L 18.74 18.74 L 18.17 19.15 L 17.47 19.40 L 16.65 19.50 L 15.74 19.44 L 14.76 19.24 L 13.75 18.92 L 12.73 18.52 L 11.73 18.06 L 10.77 17.57 L 9.88 17.10 L 9.06 16.69 L 8.34 16.36 L 7.70 16.15 L 7.16 16.08 L 6.70 16.17 L 6.31 16.43 L 5.97 16.86 L 5.67 17.46 L 5.39 18.21 L 5.11 19.08 L 4.81 20.04 L 4.48 21.06 L 4.09 22.09 L 3.66 23.10 L 3.17 24.04 L 2.61 24.87 L 2.01 25.56 L 1.37 26.08 L 0.69 26.39 L 0.00 26.50 L -0.69 26.39 L -1.37 26.08 L -2.01 25.56 L -2.61 24.87 L -3.17 24.04 L -3.66 23.10 L -4.09 22.09 L -4.48 21.06 L -4.81 20.04 L -5.11 19.08 L -5.39 18.21 L -5.67 17.46 L -5.97 16.86 L -6.31 16.43 L -6.70 16.17 L -7.16 16.08 L -7.70 16.15 L -8.34 16.36 L -9.06 16.69 L -9.87 17.10 L -10.77 17.57 L -11.73 18.06 L -12.73 18.52 L -13.75 18.92 L -14.76 19.24 L -15.74 19.44 L -16.65 19.50 L -17.47 19.40 L -18.17 19.15 L -18.74 18.74 L -19.15 18.17 L -19.40 17.47 L -19.50 16.65 L -19.44 15.74 L -19.24 14.76 L -18.92 13.75 L -18.52 12.73 L -18.06 11.73 L -17.57 10.77 L -17.10 9.87 L -16.69 9.06 L -16.36 8.34 L -16.15 7.70 L -16.08 7.16 L -16.17 6.70 L -16.43 6.31 L -16.86 5.97 L -17.46 5.67 L -18.21 5.39 L -19.08 5.11 L -20.04 4.81 L -21.06 4.48 L -22.09 4.09 L -23.10 3.66 L -24.04 3.17 L -24.87 2.61 L -25.56 2.01 L -26.08 1.37 L -26.39 0.69 L -26.50 0.00 L -26.39 -0.69 L -26.08 -1.37 L -25.56 -2.01 L -24.87 -2.61 L -24.04 -3.17 L -23.10 -3.66 L -22.09 -4.09 L -21.06 -4.48 L -20.04 -4.81 L -19.08 -5.11 L -18.21 -5.39 L -17.46 -5.67 L -16.86 -5.97 L -16.43 -6.31 L -16.17 -6.70 L -16.08 -7.16 L -16.15 -7.70 L -16.36 -8.34 L -16.69 -9.06 L -17.10 -9.87 L -17.57 -10.77 L -18.06 -11.73 L -18.52 -12.73 L -18.92 -13.75 L -19.24 -14.76 L -19.44 -15.74 L -19.50 -16.65 L -19.40 -17.47 L -19.15 -18.17 L -18.74 -18.74 L -18.17 -19.15 L -17.47 -19.40 L -16.65 -19.50 L -15.74 -19.44 L -14.76 -19.24 L -13.75 -18.92 L -12.73 -18.52 L -11.73 -18.06 L -10.77 -17.57 L -9.88 -17.10 L -9.06 -16.69 L -8.34 -16.36 L -7.70 -16.15 L -7.16 -16.08 L -6.70 -16.17 L -6.31 -16.43 L -5.97 -16.86 L -5.67 -17.46 L -5.39 -18.21 L -5.11 -19.08 L -4.81 -20.04 L -4.48 -21.06 L -4.09 -22.09 L -3.66 -23.10 L -3.17 -24.04 L -2.61 -24.87 L -2.01 -25.56 L -1.37 -26.08 L -0.69 -26.39 L -0.00 -26.50 L 0.69 -26.39 L 1.37 -26.08 L 2.01 -25.56 L 2.61 -24.87 L 3.17 -24.04 L 3.66 -23.10 L 4.09 -22.09 L 4.48 -21.06 L 4.81 -20.04 L 5.11 -19.08 L 5.39 -18.21 L 5.67 -17.46 L 5.97 -16.86 L 6.31 -16.43 L 6.70 -16.17 L 7.16 -16.08 L 7.70 -16.15 L 8.34 -16.36 L 9.06 -16.69 L 9.88 -17.10 L 10.77 -17.57 L 11.73 -18.06 L 12.73 -18.52 L 13.75 -18.92 L 14.76 -19.24 L 15.74 -19.44 L 16.65 -19.50 L 17.47 -19.40 L 18.17 -19.15 L 18.74 -18.74 L 19.15 -18.17 L 19.40 -17.47 L 19.50 -16.65 L 19.44 -15.74 L 19.24 -14.76 L 18.92 -13.75 L 18.52 -12.73 L 18.06 -11.73 L 17.57 -10.77 L 17.10 -9.87 L 16.69 -9.06 L 16.36 -8.34 L 16.15 -7.70 L 16.08 -7.16 L 16.17 -6.70 L 16.43 -6.31 L 16.86 -5.97 L 17.46 -5.67 L 18.21 -5.39 L 19.08 -5.11 L 20.04 -4.81 L 21.06 -4.48 L 22.09 -4.09 L 23.10 -3.66 L 24.04 -3.17 L 24.87 -2.61 L 25.56 -2.01 L 26.08 -1.37 L 26.39 -0.69 Z" fill="#FFDAD5" opacity="0.9"/>
-      <circle cx="0" cy="0" r="6" fill="#9C4235"/>
-    </g>
+  <!-- LEFT MAIN EXPRESSIVE CARD (Asymmetric 65%) -->
+  <rect x="4" y="4" width="582" height="288" rx="38" fill="#F4EEF9" stroke="#C9C0D6" stroke-opacity="0.38" stroke-width="1.5"/>
+  <g clip-path="url(#left-card-clip)">
+    <circle cx="540" cy="36" r="145" fill="url(#hero-glow)"/>
+    <circle cx="80" cy="300" r="115" fill="#B2F4DE" opacity="0.22"/>
   </g>
 
-  <!-- Left Content: Expressive Editorial Typography -->
-  <!-- Top status pill -->
-  <rect x="44" y="38" width="218" height="30" rx="15" fill="#EADDFF"/>
-  <circle cx="62" cy="53" r="4.5" fill="#6750A4" class="dot-pulse"/>
-  <text x="75" y="57.5" class="badge-txt" fill="#21005D">MATERIAL 3 EXPRESSIVE</text>
+  <!-- Status Pill -->
+  <rect x="42" y="34" width="230" height="32" rx="16" fill="#E9DDFF"/>
+  <circle cx="62" cy="50" r="4.5" fill="#6750A4" class="pulse"/>
+  <text x="76" y="54.5" class="kicker" fill="#22005D">MATERIAL 3 EXPRESSIVE</text>
 
-  <!-- Display Name -->
-  <text x="44" y="132" class="title">n3tsp3ctr</text>
+  <!-- Editorial Display Name -->
+  <text x="40" y="130" class="title">n3tsp3ctr</text>
+
+  <!-- Animated M3 Expressive Wavy Accent Line -->
+  <g clip-path="url(#wave-clip-hero)">
+    <g transform="translate(44, 152)">
+      <path class="wave-anim" d="M 0.00 0.00 L 2.89 2.25 L 5.78 3.45 L 8.67 3.03 L 11.56 1.20 L 14.44 -1.20 L 17.33 -3.03 L 20.22 -3.45 L 23.11 -2.25 L 26.00 0.00 L 28.89 2.25 L 31.78 3.45 L 34.67 3.03 L 37.56 1.20 L 40.44 -1.20 L 43.33 -3.03 L 46.22 -3.45 L 49.11 -2.25 L 52.00 0.00 L 54.89 2.25 L 57.78 3.45 L 60.67 3.03 L 63.56 1.20 L 66.44 -1.20 L 69.33 -3.03 L 72.22 -3.45 L 75.11 -2.25 L 78.00 -0.00 L 80.89 2.25 L 83.78 3.45 L 86.67 3.03 L 89.56 1.20 L 92.44 -1.20 L 95.33 -3.03 L 98.22 -3.45 L 101.11 -2.25 L 104.00 0.00 L 106.89 2.25 L 109.78 3.45 L 112.67 3.03 L 115.56 1.20 L 118.44 -1.20 L 121.33 -3.03 L 124.22 -3.45 L 127.11 -2.25 L 130.00 -0.00 L 132.89 2.25 L 135.78 3.45 L 138.67 3.03 L 141.56 1.20 L 144.44 -1.20 L 147.33 -3.03 L 150.22 -3.45 L 153.11 -2.25 L 156.00 -0.00 L 158.89 2.25 L 161.78 3.45 L 164.67 3.03 L 167.56 1.20 L 170.44 -1.20 L 173.33 -3.03 L 176.22 -3.45 L 179.11 -2.25 L 182.00 -0.00 L 184.89 2.25 L 187.78 3.45 L 190.67 3.03 L 193.56 1.20 L 196.44 -1.20 L 199.33 -3.03 L 202.22 -3.45 L 205.11 -2.25 L 208.00 0.00 L 210.89 2.25 L 213.78 3.45 L 216.67 3.03 L 219.56 1.20 L 222.44 -1.20 L 225.33 -3.03 L 228.22 -3.45 L 231.11 -2.25 L 234.00 -0.00 L 236.89 2.25 L 239.78 3.45 L 242.67 3.03 L 245.56 1.20 L 248.44 -1.20 L 251.33 -3.03 L 254.22 -3.45 L 257.11 -2.25 L 260.00 -0.00" stroke="#6750A4" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
 
   <!-- Subtitle -->
-  <text x="46" y="168" class="sub">Android-разработка &amp; моды для Minecraft</text>
+  <text x="42" y="190" class="sub">Android-приложения с Material 3 Expressive</text>
+  <text x="42" y="213" class="sub">и моды для Minecraft · Kotlin, Python, C#, Lua</text>
 
-  <!-- Expressive Tonal Pills -->
-  <g transform="translate(44, 196)">
-    <!-- Pill 1 -->
-    <rect x="0" y="0" width="166" height="38" rx="19" fill="#6750A4"/>
-    <text x="83" y="24" text-anchor="middle" class="chip-txt" fill="#FFFFFF">Android · M3E</text>
+  <!-- Expressive Tonal Action Pills -->
+  <g transform="translate(42, 232)">
+    <!-- Android Pill -->
+    <rect x="0" y="0" width="160" height="38" rx="19" fill="#6750A4"/>
+    <!-- Android head mini glyph -->
+    <path d="M22 21 C22 16 26 13 31 13 C36 13 40 16 40 21 Z" fill="#FFFFFF"/>
+    <line x1="25" y1="14" x2="23" y2="10.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="37" y1="14" x2="39" y2="10.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="28" cy="18" r="1.1" fill="#6750A4"/>
+    <circle cx="34" cy="18" r="1.1" fill="#6750A4"/>
+    <text x="49" y="24" class="pill-t" fill="#FFFFFF">Android · M3E</text>
 
-    <!-- Pill 2 -->
-    <rect x="178" y="0" width="174" height="38" rx="19" fill="#B7F3DF"/>
-    <text x="265" y="24" text-anchor="middle" class="chip-txt" fill="#002019">Minecraft · Mods</text>
+    <!-- Minecraft Pill -->
+    <rect x="172" y="0" width="168" height="38" rx="19" fill="#B2F4DE"/>
+    <rect x="190" y="12" width="14" height="14" rx="3" stroke="#006B58" stroke-width="2" fill="none"/>
+    <rect x="194.5" y="16.5" width="5" height="5" rx="1" fill="#006B58"/>
+    <text x="213" y="24" class="pill-t" fill="#002019">Minecraft Mods</text>
 
-    <!-- Pill 3 -->
-    <rect x="364" y="0" width="142" height="38" rx="19" fill="#FFDAD5"/>
-    <text x="435" y="24" text-anchor="middle" class="chip-txt" fill="#410002">Apps &amp; Tools</text>
+    <!-- Open Source Pill -->
+    <rect x="352" y="0" width="142" height="38" rx="19" fill="#FFDAD5"/>
+    <circle cx="372" cy="19" r="5" fill="#A43D30"/>
+    <text x="385" y="24" class="pill-t" fill="#410002">Apps &amp; UI</text>
   </g>
+
+  <!-- RIGHT TOP WIDGET: Expressive Scalloped Cookie Card -->
+  <rect x="602" y="4" width="294" height="142" rx="36" fill="#E9DDFF"/>
+  <g transform="translate(822, 75)">
+    <g class="spin">
+      <path d="M 58.50 0.00 L 58.16 1.52 L 57.18 3.00 L 55.65 4.38 L 53.71 5.65 L 51.56 6.79 L 49.38 7.82 L 47.37 8.78 L 45.72 9.72 L 44.55 10.70 L 43.95 11.78 L 43.93 13.01 L 44.45 14.44 L 45.42 16.08 L 46.67 17.92 L 48.04 19.90 L 49.34 21.97 L 50.38 24.03 L 51.02 25.99 L 51.13 27.76 L 50.66 29.25 L 49.61 30.40 L 48.02 31.19 L 46.00 31.62 L 43.69 31.75 L 41.25 31.66 L 38.85 31.46 L 36.64 31.29 L 34.74 31.28 L 33.24 31.54 L 32.17 32.17 L 31.54 33.24 L 31.28 34.74 L 31.29 36.64 L 31.46 38.85 L 31.66 41.25 L 31.75 43.69 L 31.62 46.00 L 31.19 48.02 L 30.40 49.61 L 29.25 50.66 L 27.76 51.13 L 25.99 51.02 L 24.03 50.38 L 21.97 49.34 L 19.90 48.04 L 17.92 46.67 L 16.08 45.42 L 14.44 44.45 L 13.01 43.93 L 11.78 43.95 L 10.70 44.55 L 9.72 45.72 L 8.78 47.37 L 7.82 49.38 L 6.79 51.56 L 5.65 53.71 L 4.38 55.65 L 3.00 57.18 L 1.52 58.16 L 0.00 58.50 L -1.52 58.16 L -3.00 57.18 L -4.38 55.65 L -5.65 53.71 L -6.79 51.56 L -7.82 49.38 L -8.78 47.37 L -9.72 45.72 L -10.70 44.55 L -11.78 43.95 L -13.01 43.93 L -14.44 44.45 L -16.08 45.42 L -17.92 46.67 L -19.90 48.04 L -21.97 49.34 L -24.03 50.38 L -25.99 51.02 L -27.76 51.13 L -29.25 50.66 L -30.40 49.61 L -31.19 48.02 L -31.62 46.00 L -31.75 43.69 L -31.66 41.25 L -31.46 38.85 L -31.29 36.64 L -31.28 34.74 L -31.54 33.24 L -32.17 32.17 L -33.24 31.54 L -34.74 31.28 L -36.64 31.29 L -38.85 31.46 L -41.25 31.66 L -43.69 31.75 L -46.00 31.62 L -48.02 31.19 L -49.61 30.40 L -50.66 29.25 L -51.13 27.76 L -51.02 25.99 L -50.38 24.03 L -49.34 21.97 L -48.04 19.90 L -46.67 17.92 L -45.42 16.08 L -44.45 14.44 L -43.93 13.01 L -43.95 11.78 L -44.55 10.70 L -45.72 9.72 L -47.37 8.78 L -49.38 7.82 L -51.56 6.79 L -53.71 5.65 L -55.65 4.38 L -57.18 3.00 L -58.16 1.52 L -58.50 0.00 L -58.16 -1.52 L -57.18 -3.00 L -55.65 -4.38 L -53.71 -5.65 L -51.56 -6.79 L -49.38 -7.82 L -47.37 -8.78 L -45.72 -9.72 L -44.55 -10.70 L -43.95 -11.78 L -43.93 -13.01 L -44.45 -14.44 L -45.42 -16.08 L -46.67 -17.92 L -48.04 -19.90 L -49.34 -21.97 L -50.38 -24.03 L -51.02 -25.99 L -51.13 -27.76 L -50.66 -29.25 L -49.61 -30.40 L -48.02 -31.19 L -46.00 -31.62 L -43.69 -31.75 L -41.25 -31.66 L -38.85 -31.46 L -36.64 -31.29 L -34.74 -31.28 L -33.24 -31.54 L -32.17 -32.17 L -31.54 -33.24 L -31.28 -34.74 L -31.29 -36.64 L -31.46 -38.85 L -31.66 -41.25 L -31.75 -43.69 L -31.62 -46.00 L -31.19 -48.02 L -30.40 -49.61 L -29.25 -50.66 L -27.76 -51.13 L -25.99 -51.02 L -24.03 -50.38 L -21.97 -49.34 L -19.90 -48.04 L -17.92 -46.67 L -16.08 -45.42 L -14.44 -44.45 L -13.01 -43.93 L -11.78 -43.95 L -10.70 -44.55 L -9.72 -45.72 L -8.78 -47.37 L -7.82 -49.38 L -6.79 -51.56 L -5.65 -53.71 L -4.38 -55.65 L -3.00 -57.18 L -1.52 -58.16 L -0.00 -58.50 L 1.52 -58.16 L 3.00 -57.18 L 4.38 -55.65 L 5.65 -53.71 L 6.79 -51.56 L 7.82 -49.38 L 8.78 -47.37 L 9.72 -45.72 L 10.70 -44.55 L 11.78 -43.95 L 13.01 -43.93 L 14.44 -44.45 L 16.08 -45.42 L 17.92 -46.67 L 19.90 -48.04 L 21.97 -49.34 L 24.03 -50.38 L 25.99 -51.02 L 27.76 -51.13 L 29.25 -50.66 L 30.40 -49.61 L 31.19 -48.02 L 31.62 -46.00 L 31.75 -43.69 L 31.66 -41.25 L 31.46 -38.85 L 31.29 -36.64 L 31.28 -34.74 L 31.54 -33.24 L 32.17 -32.17 L 33.24 -31.54 L 34.74 -31.28 L 36.64 -31.29 L 38.85 -31.46 L 41.25 -31.66 L 43.69 -31.75 L 46.00 -31.62 L 48.02 -31.19 L 49.61 -30.40 L 50.66 -29.25 L 51.13 -27.76 L 51.02 -25.99 L 50.38 -24.03 L 49.34 -21.97 L 48.04 -19.90 L 46.67 -17.92 L 45.42 -16.08 L 44.45 -14.44 L 43.93 -13.01 L 43.95 -11.78 L 44.55 -10.70 L 45.72 -9.72 L 47.37 -8.78 L 49.38 -7.82 L 51.56 -6.79 L 53.71 -5.65 L 55.65 -4.38 L 57.18 -3.00 L 58.16 -1.52 Z" fill="#6750A4"/>
+    </g>
+    <text x="0" y="6" text-anchor="middle" class="mono" fill="#FFFFFF">&lt;/&gt;</text>
+  </g>
+  <text x="628" y="44" class="kicker" fill="#22005D" opacity="0.78">DESIGN SYSTEM</text>
+  <text x="628" y="74" class="w-title" fill="#22005D">Expressive</text>
+  <text x="628" y="96" class="w-title" fill="#22005D">Motion &amp; UI</text>
+  <rect x="628" y="108" width="114" height="22" rx="11" fill="#6750A4" opacity="0.22"/>
+  <text x="685" y="123" text-anchor="middle" class="w-sub" fill="#22005D">Jetpack Compose</text>
+
+  <!-- RIGHT BOTTOM WIDGET: Android 16 Wavy Status Player Card -->
+  <rect x="602" y="160" width="294" height="132" rx="36" fill="#B2F4DE"/>
+  <text x="628" y="192" class="kicker" fill="#002019" opacity="0.78">NOW BUILDING</text>
+  <text x="628" y="218" class="w-title" fill="#002019">Apps &amp; Mods</text>
+
+  <!-- Signature M3E Wavy Progress Bar -->
+  <g clip-path="url(#wave-clip-mini)">
+    <g transform="translate(626, 244)">
+      <path class="wave-mini-anim" d="M 0.00 0.00 L 2.43 2.24 L 4.86 3.44 L 7.29 3.05 L 9.71 1.26 L 12.14 -1.12 L 14.57 -2.98 L 17.00 -3.46 L 19.43 -2.35 L 21.86 -0.14 L 24.29 2.13 L 26.71 3.41 L 29.14 3.12 L 31.57 1.39 L 34.00 -0.99 L 36.43 -2.91 L 38.86 -3.48 L 41.29 -2.45 L 43.71 -0.29 L 46.14 2.01 L 48.57 3.38 L 51.00 3.18 L 53.43 1.52 L 55.86 -0.85 L 58.29 -2.82 L 60.71 -3.49 L 63.14 -2.55 L 65.57 -0.43 L 68.00 1.89 L 70.43 3.34 L 72.86 3.24 L 75.29 1.65 L 77.71 -0.71 L 80.14 -2.74 L 82.57 -3.50 L 85.00 -2.65 L 87.43 -0.57 L 89.86 1.77 L 92.29 3.29 L 94.71 3.29 L 97.14 1.77 L 99.57 -0.57 L 102.00 -2.65 L 104.43 -3.50 L 106.86 -2.74 L 109.29 -0.71 L 111.71 1.65 L 114.14 3.24 L 116.57 3.34 L 119.00 1.89 L 121.43 -0.43 L 123.86 -2.55 L 126.29 -3.49 L 128.71 -2.82 L 131.14 -0.85 L 133.57 1.52 L 136.00 3.18 L 138.43 3.38 L 140.86 2.01 L 143.29 -0.29 L 145.71 -2.45 L 148.14 -3.48 L 150.57 -2.91 L 153.00 -0.99 L 155.43 1.39 L 157.86 3.12 L 160.29 3.41 L 162.71 2.13 L 165.14 -0.14 L 167.57 -2.35 L 170.00 -3.46" stroke="#006B58" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+  <!-- Progress Thumb + Remaining Track -->
+  <rect x="765" y="234" width="4.5" height="20" rx="2.25" fill="#002019"/>
+  <line x1="778" y1="244" x2="866" y2="244" stroke="#002019" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+
+  <text x="628" y="274" class="w-sub" fill="#002019" opacity="0.82">Android · Fabric · Tools</text>
 </svg>

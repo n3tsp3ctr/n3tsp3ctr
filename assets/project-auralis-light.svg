@@ -1,28 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="186" viewBox="0 0 440 186" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="210" viewBox="0 0 442 210" fill="none">
   <defs>
     <style>
-      .p-tag { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.8px; fill: #6750A4; }
-      .p-title { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 22px; font-weight: 800; letter-spacing: -0.4px; fill: #1D1B20; }
+      .p-tag { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 800; letter-spacing: 0.9px; fill: #6750A4; }
+      .p-title { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 26px; font-weight: 800; letter-spacing: -0.6px; fill: #1D1B22; }
       .p-desc { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 13.5px; font-weight: 500; fill: #49454F; }
       .chip-t { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; }
+      @keyframes eq1 { 0%, 100% { height: 10px; y: 20px; } 50% { height: 24px; y: 6px; } }
+      @keyframes eq2 { 0%, 100% { height: 22px; y: 8px; } 50% { height: 8px; y: 22px; } }
+      @keyframes eq3 { 0%, 100% { height: 14px; y: 16px; } 50% { height: 26px; y: 4px; } }
+      .b1 { animation: eq1 1.1s ease-in-out infinite; }
+      .b2 { animation: eq2 0.9s ease-in-out infinite; }
+      .b3 { animation: eq3 1.3s ease-in-out infinite; }
     </style>
   </defs>
 
-  <rect x="3" y="3" width="434" height="180" rx="30" fill="#F3EDF7" stroke="#CAC4D0" stroke-opacity="0.4" stroke-width="1.5"/>
+  <rect x="3" y="3" width="436" height="204" rx="34" fill="#F4EEF9" stroke="#C9C0D6" stroke-opacity="0.4" stroke-width="1.5"/>
 
-  <!-- Expressive corner badge -->
-  <path d="M 417.50 46.00 L 417.37 46.77 L 416.99 47.52 L 416.39 48.23 L 415.60 48.90 L 414.68 49.51 L 413.68 50.07 L 412.67 50.57 L 411.72 51.04 L 410.88 51.49 L 410.19 51.94 L 409.69 52.42 L 409.40 52.95 L 409.32 53.55 L 409.44 54.23 L 409.73 55.00 L 410.15 55.86 L 410.65 56.80 L 411.17 57.80 L 411.65 58.84 L 412.03 59.88 L 412.28 60.88 L 412.35 61.81 L 412.21 62.64 L 411.87 63.34 L 411.31 63.89 L 410.56 64.27 L 409.65 64.49 L 408.62 64.57 L 407.52 64.52 L 406.38 64.38 L 405.27 64.20 L 404.23 64.02 L 403.28 63.89 L 402.45 63.85 L 401.77 63.95 L 401.23 64.20 L 400.81 64.64 L 400.51 65.26 L 400.29 66.06 L 400.12 67.00 L 399.97 68.05 L 399.80 69.17 L 399.58 70.28 L 399.29 71.35 L 398.90 72.31 L 398.40 73.10 L 397.81 73.70 L 397.12 74.06 L 396.34 74.17 L 395.51 74.04 L 394.65 73.69 L 393.77 73.14 L 392.90 72.46 L 392.07 71.68 L 391.28 70.88 L 390.53 70.12 L 389.85 69.45 L 389.20 68.94 L 388.59 68.61 L 388.00 68.50 L 387.41 68.61 L 386.80 68.94 L 386.15 69.45 L 385.47 70.12 L 384.72 70.88 L 383.93 71.68 L 383.10 72.46 L 382.23 73.14 L 381.35 73.69 L 380.49 74.04 L 379.66 74.17 L 378.88 74.06 L 378.19 73.70 L 377.60 73.10 L 377.10 72.31 L 376.71 71.35 L 376.42 70.28 L 376.20 69.17 L 376.03 68.05 L 375.88 67.00 L 375.71 66.06 L 375.49 65.26 L 375.19 64.64 L 374.77 64.20 L 374.23 63.95 L 373.55 63.85 L 372.72 63.89 L 371.77 64.02 L 370.73 64.20 L 369.62 64.38 L 368.48 64.52 L 367.38 64.57 L 366.35 64.49 L 365.44 64.27 L 364.69 63.89 L 364.13 63.34 L 363.79 62.64 L 363.65 61.81 L 363.72 60.88 L 363.97 59.88 L 364.35 58.84 L 364.83 57.80 L 365.35 56.80 L 365.85 55.86 L 366.27 55.00 L 366.56 54.23 L 366.68 53.55 L 366.60 52.95 L 366.31 52.42 L 365.81 51.94 L 365.12 51.49 L 364.28 51.04 L 363.33 50.57 L 362.32 50.07 L 361.32 49.51 L 360.40 48.90 L 359.61 48.23 L 359.01 47.52 L 358.63 46.77 L 358.50 46.00 L 358.63 45.23 L 359.01 44.48 L 359.61 43.77 L 360.40 43.10 L 361.32 42.49 L 362.32 41.93 L 363.33 41.43 L 364.28 40.96 L 365.12 40.51 L 365.81 40.06 L 366.31 39.58 L 366.60 39.05 L 366.68 38.45 L 366.56 37.77 L 366.27 37.00 L 365.85 36.14 L 365.35 35.20 L 364.83 34.20 L 364.35 33.16 L 363.97 32.13 L 363.72 31.12 L 363.65 30.19 L 363.79 29.36 L 364.13 28.66 L 364.69 28.11 L 365.44 27.73 L 366.35 27.51 L 367.38 27.43 L 368.48 27.48 L 369.62 27.62 L 370.73 27.80 L 371.77 27.98 L 372.72 28.11 L 373.55 28.15 L 374.23 28.05 L 374.77 27.80 L 375.19 27.36 L 375.49 26.74 L 375.71 25.94 L 375.88 25.00 L 376.03 23.95 L 376.20 22.83 L 376.42 21.72 L 376.71 20.65 L 377.10 19.69 L 377.60 18.90 L 378.19 18.30 L 378.88 17.94 L 379.66 17.83 L 380.49 17.96 L 381.35 18.31 L 382.23 18.86 L 383.10 19.54 L 383.93 20.32 L 384.72 21.12 L 385.47 21.88 L 386.15 22.55 L 386.80 23.06 L 387.41 23.39 L 388.00 23.50 L 388.59 23.39 L 389.20 23.06 L 389.85 22.55 L 390.53 21.88 L 391.28 21.12 L 392.07 20.32 L 392.90 19.54 L 393.77 18.86 L 394.65 18.31 L 395.51 17.96 L 396.34 17.83 L 397.12 17.94 L 397.81 18.30 L 398.40 18.90 L 398.90 19.69 L 399.29 20.65 L 399.58 21.72 L 399.80 22.83 L 399.97 23.95 L 400.12 25.00 L 400.29 25.94 L 400.51 26.74 L 400.81 27.36 L 401.23 27.80 L 401.77 28.05 L 402.45 28.15 L 403.28 28.11 L 404.23 27.98 L 405.27 27.80 L 406.38 27.62 L 407.52 27.48 L 408.62 27.43 L 409.65 27.51 L 410.56 27.73 L 411.31 28.11 L 411.87 28.66 L 412.21 29.36 L 412.35 30.19 L 412.28 31.12 L 412.03 32.13 L 411.65 33.16 L 411.17 34.20 L 410.65 35.20 L 410.15 36.14 L 409.73 37.00 L 409.44 37.77 L 409.32 38.45 L 409.40 39.05 L 409.69 39.58 L 410.19 40.06 L 410.88 40.51 L 411.72 40.96 L 412.67 41.43 L 413.68 41.93 L 414.68 42.49 L 415.60 43.10 L 416.39 43.77 L 416.99 44.48 L 417.37 45.23 Z" fill="#EADDFF"/>
-  <path d="M383 51 L393 41 M385 41 L393 41 L393 49" stroke="#6750A4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Top-right expressive equalizer + M3 FAB -->
+  <rect x="316" y="24" width="48" height="48" rx="18" fill="#E9DDFF"/>
+  <g transform="translate(328, 33)">
+    <rect class="b1" x="2" y="14" width="5" height="16" rx="2.5" fill="#6750A4"/>
+    <rect class="b2" x="10" y="6" width="5" height="24" rx="2.5" fill="#6750A4"/>
+    <rect class="b3" x="18" y="12" width="5" height="18" rx="2.5" fill="#6750A4"/>
+  </g>
 
-  <text x="26" y="38" class="p-tag">ANDROID · MATERIAL 3 EXPRESSIVE</text>
-  <text x="26" y="68" class="p-title">Auralis</text>
-  <text x="26" y="98" class="p-desc">Альтернативный клиент Яндекс Музыки</text>
-  <text x="26" y="118" class="p-desc">в стиле Material 3 Expressive и Jetpack Compose.</text>
+  <circle cx="394" cy="48" r="22" fill="#6750A4"/>
+  <path d="M388 54 L400 42 M391 42 L400 42 L400 51" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <rect x="26" y="138" width="74" height="26" rx="13" fill="#EADDFF"/>
-  <text x="63.0" y="155" text-anchor="middle" class="chip-t" fill="#21005D">Kotlin</text>
-  <rect x="108" y="138" width="82" height="26" rx="13" fill="#EADDFF"/>
-  <text x="149.0" y="155" text-anchor="middle" class="chip-t" fill="#21005D">Compose</text>
-  <rect x="198" y="138" width="82" height="26" rx="13" fill="#EADDFF"/>
-  <text x="239.0" y="155" text-anchor="middle" class="chip-t" fill="#21005D">Android</text>
+  <text x="28" y="40" class="p-tag">ANDROID · MUSIC CLIENT</text>
+  <text x="28" y="76" class="p-title">Auralis</text>
+  <text x="28" y="108" class="p-desc">Альтернативный клиент Яндекс Музыки</text>
+  <text x="28" y="128" class="p-desc">в стиле Material 3 Expressive: Моя волна,</text>
+  <text x="28" y="148" class="p-desc">10-полосный EQ, виджеты и Android Auto.</text>
+
+  <rect x="28" y="164" width="70" height="26" rx="13" fill="#E9DDFF"/>
+  <text x="63" y="181" text-anchor="middle" class="chip-t" fill="#22005D">Kotlin</text>
+  <rect x="106" y="164" width="90" height="26" rx="13" fill="#E9DDFF"/>
+  <text x="151" y="181" text-anchor="middle" class="chip-t" fill="#22005D">Compose</text>
+  <rect x="204" y="164" width="118" height="26" rx="13" fill="#FFDAD5"/>
+  <text x="263" y="181" text-anchor="middle" class="chip-t" fill="#410002">M3 Expressive</text>
 </svg>

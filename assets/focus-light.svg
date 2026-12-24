@@ -1,44 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="208" viewBox="0 0 900 208" fill="none">
   <defs>
     <style>
-      .card-kicker { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 11.5px; font-weight: 700; letter-spacing: 0.8px; }
-      .card-title { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 23px; font-weight: 800; letter-spacing: -0.4px; }
-      .card-desc { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 500; }
-      .pill-t { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; }
+      .kicker { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 800; letter-spacing: 0.9px; }
+      .h2 { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 24px; font-weight: 800; letter-spacing: -0.5px; }
+      .body { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 500; }
+      .tag { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      .float-cube { animation: floatY 3.6s ease-in-out infinite; }
     </style>
   </defs>
 
-  <!-- Left Card: Android Apps -->
-  <rect x="4" y="4" width="438" height="168" rx="32" fill="#EADDFF"/>
-  <g transform="translate(52, 54)">
-    <path d="M 17.50 0.00 L 17.53 0.61 L 17.63 1.23 L 17.79 1.87 L 18.01 2.53 L 18.27 3.22 L 18.57 3.95 L 18.90 4.71 L 19.25 5.52 L 19.60 6.37 L 19.94 7.26 L 20.25 8.18 L 20.53 9.14 L 20.75 10.12 L 20.91 11.12 L 21.00 12.12 L 21.01 13.13 L 20.92 14.11 L 20.74 15.07 L 20.47 15.99 L 20.09 16.86 L 19.62 17.67 L 19.05 18.40 L 18.40 19.05 L 17.67 19.62 L 16.86 20.09 L 15.99 20.47 L 15.07 20.74 L 14.11 20.92 L 13.13 21.01 L 12.13 21.00 L 11.12 20.91 L 10.12 20.75 L 9.14 20.53 L 8.18 20.25 L 7.26 19.94 L 6.37 19.60 L 5.52 19.25 L 4.71 18.90 L 3.95 18.57 L 3.22 18.27 L 2.53 18.01 L 1.87 17.79 L 1.23 17.63 L 0.61 17.53 L 0.00 17.50 L -0.61 17.53 L -1.23 17.63 L -1.87 17.79 L -2.53 18.01 L -3.22 18.27 L -3.95 18.57 L -4.71 18.90 L -5.52 19.25 L -6.37 19.60 L -7.26 19.94 L -8.18 20.25 L -9.14 20.53 L -10.12 20.75 L -11.12 20.91 L -12.12 21.00 L -13.13 21.01 L -14.11 20.92 L -15.07 20.74 L -15.99 20.47 L -16.86 20.09 L -17.67 19.62 L -18.40 19.05 L -19.05 18.40 L -19.62 17.67 L -20.09 16.86 L -20.47 15.99 L -20.74 15.07 L -20.92 14.11 L -21.01 13.13 L -21.00 12.12 L -20.91 11.12 L -20.75 10.12 L -20.53 9.14 L -20.25 8.18 L -19.94 7.26 L -19.60 6.37 L -19.25 5.52 L -18.90 4.71 L -18.57 3.95 L -18.27 3.22 L -18.01 2.53 L -17.79 1.87 L -17.63 1.23 L -17.53 0.61 L -17.50 0.00 L -17.53 -0.61 L -17.63 -1.23 L -17.79 -1.87 L -18.01 -2.53 L -18.27 -3.22 L -18.57 -3.95 L -18.90 -4.71 L -19.25 -5.52 L -19.60 -6.37 L -19.94 -7.26 L -20.25 -8.18 L -20.53 -9.14 L -20.75 -10.12 L -20.91 -11.12 L -21.00 -12.13 L -21.01 -13.13 L -20.92 -14.11 L -20.74 -15.07 L -20.47 -15.99 L -20.09 -16.86 L -19.62 -17.67 L -19.05 -18.40 L -18.40 -19.05 L -17.67 -19.62 L -16.86 -20.09 L -15.99 -20.47 L -15.07 -20.74 L -14.11 -20.92 L -13.13 -21.01 L -12.13 -21.00 L -11.12 -20.91 L -10.12 -20.75 L -9.14 -20.53 L -8.18 -20.25 L -7.26 -19.94 L -6.37 -19.60 L -5.52 -19.25 L -4.71 -18.90 L -3.95 -18.57 L -3.22 -18.27 L -2.53 -18.01 L -1.87 -17.79 L -1.23 -17.63 L -0.61 -17.53 L -0.00 -17.50 L 0.61 -17.53 L 1.23 -17.63 L 1.87 -17.79 L 2.53 -18.01 L 3.22 -18.27 L 3.95 -18.57 L 4.71 -18.90 L 5.52 -19.25 L 6.37 -19.60 L 7.26 -19.94 L 8.18 -20.25 L 9.14 -20.53 L 10.12 -20.75 L 11.12 -20.91 L 12.13 -21.00 L 13.13 -21.01 L 14.11 -20.92 L 15.07 -20.74 L 15.99 -20.47 L 16.86 -20.09 L 17.67 -19.62 L 18.40 -19.05 L 19.05 -18.40 L 19.62 -17.67 L 20.09 -16.86 L 20.47 -15.99 L 20.74 -15.07 L 20.92 -14.11 L 21.01 -13.13 L 21.00 -12.13 L 20.91 -11.12 L 20.75 -10.12 L 20.53 -9.14 L 20.25 -8.18 L 19.94 -7.26 L 19.60 -6.37 L 19.25 -5.52 L 18.90 -4.71 L 18.57 -3.95 L 18.27 -3.22 L 18.01 -2.53 L 17.79 -1.87 L 17.63 -1.23 L 17.53 -0.61 Z" fill="#6750A4"/>
-    <!-- Minimal smartphone glyph -->
-    <rect x="-7" y="-11" width="14" height="22" rx="3.5" stroke="#FFFFFF" stroke-width="2.2" fill="none"/>
-    <line x1="-2.5" y1="7" x2="2.5" y2="7" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
-  </g>
-  <text x="92" y="44" class="card-kicker" fill="#21005D" opacity="0.8">MOBILE &amp; UI</text>
-  <text x="92" y="72" class="card-title" fill="#21005D">Android-приложения</text>
-  <text x="30" y="108" class="card-desc" fill="#21005D" opacity="0.9">Делаю приложения с дизайном Material 3 Expressive</text>
-  <text x="30" y="128" class="card-desc" fill="#21005D" opacity="0.9">и любые другие утилиты и клиенты под Android.</text>
-  <rect x="30" y="140" width="124" height="22" rx="11" fill="#6750A4" opacity="0.22"/>
-  <text x="92" y="155" text-anchor="middle" class="pill-t" fill="#21005D">Jetpack Compose</text>
-  <rect x="162" y="140" width="96" height="22" rx="11" fill="#6750A4" opacity="0.22"/>
-  <text x="210" y="155" text-anchor="middle" class="pill-t" fill="#21005D">Material You</text>
+  <!-- LEFT ASYMMETRIC CARD (58%): Android & Material 3 Expressive with Mini UI Preview -->
+  <rect x="4" y="4" width="516" height="200" rx="34" fill="#F4EEF9" stroke="#C9C0D6" stroke-opacity="0.38" stroke-width="1.5"/>
 
-  <!-- Right Card: Minecraft Mods -->
-  <rect x="458" y="4" width="438" height="168" rx="32" fill="#B7F3DF"/>
-  <g transform="translate(506, 54)">
-    <path d="M 26.00 0.00 L 25.89 0.68 L 25.56 1.34 L 25.04 1.97 L 24.37 2.56 L 23.57 3.10 L 22.72 3.60 L 21.85 4.05 L 21.03 4.47 L 20.30 4.87 L 19.71 5.28 L 19.27 5.71 L 19.02 6.18 L 18.95 6.71 L 19.05 7.31 L 19.29 7.99 L 19.64 8.74 L 20.06 9.57 L 20.49 10.44 L 20.90 11.35 L 21.22 12.25 L 21.42 13.13 L 21.47 13.94 L 21.34 14.67 L 21.03 15.28 L 20.55 15.77 L 19.89 16.11 L 19.10 16.31 L 18.21 16.39 L 17.25 16.37 L 16.26 16.26 L 15.30 16.12 L 14.39 15.98 L 13.56 15.88 L 12.84 15.86 L 12.24 15.95 L 11.76 16.18 L 11.39 16.57 L 11.11 17.11 L 10.91 17.80 L 10.75 18.62 L 10.60 19.53 L 10.44 20.49 L 10.24 21.46 L 9.97 22.38 L 9.61 23.21 L 9.17 23.90 L 8.64 24.41 L 8.03 24.73 L 7.36 24.83 L 6.63 24.73 L 5.86 24.43 L 5.09 23.96 L 4.33 23.38 L 3.60 22.72 L 2.90 22.03 L 2.25 21.38 L 1.64 20.81 L 1.07 20.37 L 0.53 20.10 L 0.00 20.00 L -0.53 20.10 L -1.07 20.37 L -1.64 20.81 L -2.25 21.38 L -2.90 22.03 L -3.60 22.72 L -4.33 23.38 L -5.09 23.96 L -5.86 24.43 L -6.63 24.73 L -7.36 24.83 L -8.03 24.73 L -8.64 24.41 L -9.17 23.90 L -9.61 23.21 L -9.97 22.38 L -10.24 21.46 L -10.44 20.49 L -10.60 19.53 L -10.75 18.62 L -10.91 17.80 L -11.11 17.11 L -11.39 16.57 L -11.76 16.18 L -12.24 15.95 L -12.84 15.86 L -13.56 15.88 L -14.39 15.98 L -15.30 16.12 L -16.26 16.26 L -17.25 16.37 L -18.21 16.39 L -19.10 16.31 L -19.89 16.11 L -20.55 15.77 L -21.03 15.28 L -21.34 14.67 L -21.47 13.94 L -21.42 13.13 L -21.22 12.25 L -20.90 11.35 L -20.49 10.44 L -20.06 9.57 L -19.64 8.74 L -19.29 7.99 L -19.05 7.31 L -18.95 6.71 L -19.02 6.18 L -19.27 5.71 L -19.71 5.28 L -20.30 4.87 L -21.03 4.47 L -21.85 4.05 L -22.72 3.60 L -23.57 3.10 L -24.37 2.56 L -25.04 1.97 L -25.56 1.34 L -25.89 0.68 L -26.00 0.00 L -25.89 -0.68 L -25.56 -1.34 L -25.04 -1.97 L -24.37 -2.56 L -23.57 -3.10 L -22.72 -3.60 L -21.85 -4.05 L -21.03 -4.47 L -20.30 -4.87 L -19.71 -5.28 L -19.27 -5.71 L -19.02 -6.18 L -18.95 -6.71 L -19.05 -7.31 L -19.29 -7.99 L -19.64 -8.74 L -20.06 -9.57 L -20.49 -10.44 L -20.90 -11.35 L -21.22 -12.25 L -21.42 -13.13 L -21.47 -13.94 L -21.34 -14.67 L -21.03 -15.28 L -20.55 -15.77 L -19.89 -16.11 L -19.10 -16.31 L -18.21 -16.39 L -17.25 -16.37 L -16.26 -16.26 L -15.30 -16.12 L -14.39 -15.98 L -13.56 -15.88 L -12.84 -15.86 L -12.24 -15.95 L -11.76 -16.18 L -11.39 -16.57 L -11.11 -17.11 L -10.91 -17.80 L -10.75 -18.62 L -10.60 -19.53 L -10.44 -20.49 L -10.24 -21.46 L -9.97 -22.38 L -9.61 -23.21 L -9.17 -23.90 L -8.64 -24.41 L -8.03 -24.73 L -7.36 -24.83 L -6.63 -24.73 L -5.86 -24.43 L -5.09 -23.96 L -4.33 -23.38 L -3.60 -22.72 L -2.90 -22.03 L -2.25 -21.38 L -1.64 -20.81 L -1.07 -20.37 L -0.53 -20.10 L -0.00 -20.00 L 0.53 -20.10 L 1.07 -20.37 L 1.64 -20.81 L 2.25 -21.38 L 2.90 -22.03 L 3.60 -22.72 L 4.33 -23.38 L 5.09 -23.96 L 5.86 -24.43 L 6.63 -24.73 L 7.36 -24.83 L 8.03 -24.73 L 8.64 -24.41 L 9.17 -23.90 L 9.61 -23.21 L 9.97 -22.38 L 10.24 -21.46 L 10.44 -20.49 L 10.60 -19.53 L 10.75 -18.62 L 10.91 -17.80 L 11.11 -17.11 L 11.39 -16.57 L 11.76 -16.18 L 12.24 -15.95 L 12.84 -15.86 L 13.56 -15.88 L 14.39 -15.98 L 15.30 -16.12 L 16.26 -16.26 L 17.25 -16.37 L 18.21 -16.39 L 19.10 -16.31 L 19.89 -16.11 L 20.55 -15.77 L 21.03 -15.28 L 21.34 -14.67 L 21.47 -13.94 L 21.42 -13.13 L 21.22 -12.25 L 20.90 -11.35 L 20.49 -10.44 L 20.06 -9.57 L 19.64 -8.74 L 19.29 -7.99 L 19.05 -7.31 L 18.95 -6.71 L 19.02 -6.18 L 19.27 -5.71 L 19.71 -5.28 L 20.30 -4.87 L 21.03 -4.47 L 21.85 -4.05 L 22.72 -3.60 L 23.57 -3.10 L 24.37 -2.56 L 25.04 -1.97 L 25.56 -1.34 L 25.89 -0.68 Z" fill="#006B58"/>
-    <!-- Minimal cube glyph -->
-    <rect x="-8" y="-8" width="16" height="16" rx="3" stroke="#FFFFFF" stroke-width="2.2" fill="none"/>
-    <rect x="-3" y="-3" width="6" height="6" rx="1" fill="#FFFFFF"/>
+  <text x="32" y="38" class="kicker" fill="#6750A4">MOBILE ENGINEERING</text>
+  <text x="32" y="70" class="h2" fill="#1D1B22">Android &amp; Material 3E</text>
+  <text x="32" y="100" class="body" fill="#49454F">Создаю приложения под Android с упором</text>
+  <text x="32" y="121" class="body" fill="#49454F">на выразительный UI, плавную физику</text>
+  <text x="32" y="142" class="body" fill="#49454F">и удобство — от плееров до утилит.</text>
+
+  <!-- Tags -->
+  <rect x="32" y="160" width="122" height="26" rx="13" fill="#E9DDFF"/>
+  <text x="93" y="177" text-anchor="middle" class="tag" fill="#22005D">Jetpack Compose</text>
+  <rect x="162" y="160" width="94" height="26" rx="13" fill="#E9DDFF"/>
+  <text x="209" y="177" text-anchor="middle" class="tag" fill="#22005D">Material You</text>
+  <rect x="264" y="160" width="76" height="26" rx="13" fill="#FFDAD5"/>
+  <text x="302" y="177" text-anchor="middle" class="tag" fill="#410002">Kotlin</text>
+
+  <!-- Mini Stylized Android Phone M3E Widget Preview on the Right Side of Card -->
+  <g transform="translate(366, 22)">
+    <rect x="0" y="0" width="132" height="164" rx="24" fill="#EAE2F2" stroke="#C9C0D6" stroke-opacity="0.45" stroke-width="1.5"/>
+    <!-- Status bar pill -->
+    <rect x="46" y="10" width="40" height="5" rx="2.5" fill="#C9C0D6" opacity="0.6"/>
+    <!-- Dynamic color media card inside phone -->
+    <rect x="12" y="24" width="108" height="72" rx="18" fill="#E9DDFF"/>
+    <g transform="translate(38, 56)">
+      <path d="M 15.50 0.00 L 15.53 0.54 L 15.64 1.09 L 15.80 1.66 L 16.03 2.25 L 16.30 2.87 L 16.62 3.53 L 16.96 4.23 L 17.33 4.97 L 17.70 5.75 L 18.06 6.57 L 18.40 7.43 L 18.70 8.33 L 18.95 9.24 L 19.15 10.18 L 19.27 11.12 L 19.31 12.07 L 19.26 12.99 L 19.13 13.90 L 18.89 14.76 L 18.56 15.57 L 18.13 16.33 L 17.62 17.01 L 17.01 17.62 L 16.33 18.13 L 15.57 18.56 L 14.76 18.89 L 13.90 19.13 L 12.99 19.26 L 12.07 19.31 L 11.13 19.27 L 10.18 19.15 L 9.24 18.95 L 8.33 18.70 L 7.43 18.40 L 6.57 18.06 L 5.75 17.70 L 4.97 17.33 L 4.23 16.96 L 3.53 16.62 L 2.87 16.30 L 2.25 16.03 L 1.66 15.80 L 1.09 15.64 L 0.54 15.53 L 0.00 15.50 L -0.54 15.53 L -1.09 15.64 L -1.66 15.80 L -2.25 16.03 L -2.87 16.30 L -3.53 16.62 L -4.23 16.96 L -4.97 17.33 L -5.75 17.70 L -6.57 18.06 L -7.43 18.40 L -8.33 18.70 L -9.24 18.95 L -10.18 19.15 L -11.12 19.27 L -12.07 19.31 L -12.99 19.26 L -13.90 19.13 L -14.76 18.89 L -15.57 18.56 L -16.33 18.13 L -17.01 17.62 L -17.62 17.01 L -18.13 16.33 L -18.56 15.57 L -18.89 14.76 L -19.13 13.90 L -19.26 12.99 L -19.31 12.07 L -19.27 11.12 L -19.15 10.18 L -18.95 9.24 L -18.70 8.33 L -18.40 7.43 L -18.06 6.57 L -17.70 5.75 L -17.33 4.97 L -16.96 4.23 L -16.62 3.53 L -16.30 2.87 L -16.03 2.25 L -15.80 1.66 L -15.64 1.09 L -15.53 0.54 L -15.50 0.00 L -15.53 -0.54 L -15.64 -1.09 L -15.80 -1.66 L -16.03 -2.25 L -16.30 -2.87 L -16.62 -3.53 L -16.96 -4.23 L -17.33 -4.97 L -17.70 -5.75 L -18.06 -6.57 L -18.40 -7.43 L -18.70 -8.33 L -18.95 -9.24 L -19.15 -10.18 L -19.27 -11.13 L -19.31 -12.07 L -19.26 -12.99 L -19.13 -13.90 L -18.89 -14.76 L -18.56 -15.57 L -18.13 -16.33 L -17.62 -17.01 L -17.01 -17.62 L -16.33 -18.13 L -15.57 -18.56 L -14.76 -18.89 L -13.90 -19.13 L -12.99 -19.26 L -12.07 -19.31 L -11.13 -19.27 L -10.18 -19.15 L -9.24 -18.95 L -8.33 -18.70 L -7.43 -18.40 L -6.57 -18.06 L -5.75 -17.70 L -4.97 -17.33 L -4.23 -16.96 L -3.53 -16.62 L -2.87 -16.30 L -2.25 -16.03 L -1.66 -15.80 L -1.09 -15.64 L -0.54 -15.53 L -0.00 -15.50 L 0.54 -15.53 L 1.09 -15.64 L 1.66 -15.80 L 2.25 -16.03 L 2.87 -16.30 L 3.53 -16.62 L 4.23 -16.96 L 4.97 -17.33 L 5.75 -17.70 L 6.57 -18.06 L 7.43 -18.40 L 8.33 -18.70 L 9.24 -18.95 L 10.18 -19.15 L 11.13 -19.27 L 12.07 -19.31 L 12.99 -19.26 L 13.90 -19.13 L 14.76 -18.89 L 15.57 -18.56 L 16.33 -18.13 L 17.01 -17.62 L 17.62 -17.01 L 18.13 -16.33 L 18.56 -15.57 L 18.89 -14.76 L 19.13 -13.90 L 19.26 -12.99 L 19.31 -12.07 L 19.27 -11.13 L 19.15 -10.18 L 18.95 -9.24 L 18.70 -8.33 L 18.40 -7.43 L 18.06 -6.57 L 17.70 -5.75 L 17.33 -4.97 L 16.96 -4.23 L 16.62 -3.53 L 16.30 -2.87 L 16.03 -2.25 L 15.80 -1.66 L 15.64 -1.09 L 15.53 -0.54 Z" fill="#6750A4"/>
+    </g>
+    <rect x="64" y="42" width="44" height="8" rx="4" fill="#22005D" opacity="0.85"/>
+    <rect x="64" y="56" width="32" height="6" rx="3" fill="#22005D" opacity="0.45"/>
+    <!-- Mini wavy seekbar -->
+    <g transform="translate(22, 82)">
+      <path d="M 0.00 0.00 L 2.20 1.84 L 4.40 2.02 L 6.60 0.39 L 8.80 -1.59 L 11.00 -2.14 L 13.20 -0.77 L 15.40 1.29 L 17.60 2.20 L 19.80 1.13 L 22.00 -0.95 L 24.20 -2.18 L 26.40 -1.45 L 28.60 0.59 L 30.80 2.09 L 33.00 1.72 L 35.20 -0.20 L 37.40 -1.94 L 39.60 -1.94 L 41.80 -0.20 L 44.00 1.72 L 46.20 2.09 L 48.40 0.59 L 50.60 -1.45 L 52.80 -2.18 L 55.00 -0.95 L 57.20 1.13 L 59.40 2.20 L 61.60 1.29 L 63.80 -0.77 L 66.00 -2.14 L 68.20 -1.59 L 70.40 0.39 L 72.60 2.02 L 74.80 1.84 L 77.00 -0.00 L 79.20 -1.84 L 81.40 -2.02 L 83.60 -0.39 L 85.80 1.59 L 88.00 2.14" stroke="#6750A4" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+    </g>
+    <!-- Bottom expressive buttons -->
+    <rect x="12" y="106" width="50" height="44" rx="16" fill="#B2F4DE"/>
+    <circle cx="37" cy="128" r="8" fill="#006B58"/>
+    <rect x="70" y="106" width="50" height="44" rx="22" fill="#FFDAD5"/>
+    <rect x="87" y="122" width="16" height="12" rx="4" fill="#A43D30"/>
   </g>
-  <text x="546" y="44" class="card-kicker" fill="#002019" opacity="0.8">GAME MODDING</text>
-  <text x="546" y="72" class="card-title" fill="#002019">Моды для Minecraft</text>
-  <text x="484" y="108" class="card-desc" fill="#002019" opacity="0.9">Разрабатываю моды, улучшающие геймплей,</text>
-  <text x="484" y="128" class="card-desc" fill="#002019" opacity="0.9">механики и удобство игры (QoL &amp; Fabric).</text>
-  <rect x="484" y="140" width="76" height="22" rx="11" fill="#006B58" opacity="0.22"/>
-  <text x="522" y="155" text-anchor="middle" class="pill-t" fill="#002019">Fabric</text>
-  <rect x="568" y="140" width="104" height="22" rx="11" fill="#006B58" opacity="0.22"/>
-  <text x="620" y="155" text-anchor="middle" class="pill-t" fill="#002019">Gameplay QoL</text>
+
+  <!-- RIGHT ASYMMETRIC CARD (42%): Minecraft Modding with Isometric 3D Block -->
+  <rect x="536" y="4" width="360" height="200" rx="34" fill="#B2F4DE"/>
+
+  <!-- Isometric 3D Minecraft Block Illustration -->
+  <g transform="translate(822, 66)">
+    <g class="float-cube">
+      <!-- Top face -->
+      <polygon points="0,-32 30,-16 0,0 -30,-16" fill="#006B58"/>
+      <!-- Left face -->
+      <polygon points="-30,-16 0,0 0,34 -30,18" fill="#002019" opacity="0.28"/>
+      <!-- Right face -->
+      <polygon points="30,-16 0,0 0,34 30,18" fill="#002019" opacity="0.16"/>
+      <!-- Subtle pixel grass lip -->
+      <polygon points="-30,-16 0,0 0,8 -30,-8" fill="#006B58" opacity="0.7"/>
+      <polygon points="30,-16 0,0 0,8 30,-8" fill="#006B58" opacity="0.5"/>
+    </g>
+  </g>
+
+  <text x="564" y="38" class="kicker" fill="#002019" opacity="0.78">GAME MODDING</text>
+  <text x="564" y="70" class="h2" fill="#002019">Minecraft Моды</text>
+  <text x="564" y="102" class="body" fill="#002019" opacity="0.9">Пишу моды под Fabric,</text>
+  <text x="564" y="123" class="body" fill="#002019" opacity="0.9">прокачиваю механики и</text>
+  <text x="564" y="144" class="body" fill="#002019" opacity="0.9">убираю лишнюю рутину.</text>
+
+  <rect x="564" y="160" width="76" height="26" rx="13" fill="#006B58" opacity="0.24"/>
+  <text x="602" y="177" text-anchor="middle" class="tag" fill="#002019">Fabric</text>
+  <rect x="648" y="160" width="98" height="26" rx="13" fill="#006B58" opacity="0.24"/>
+  <text x="697" y="177" text-anchor="middle" class="tag" fill="#002019">QoL &amp; Tools</text>
+  <rect x="754" y="160" width="66" height="26" rx="13" fill="#006B58" opacity="0.24"/>
+  <text x="787" y="177" text-anchor="middle" class="tag" fill="#002019">Java</text>
 </svg>

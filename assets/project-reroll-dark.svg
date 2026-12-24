@@ -1,28 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="186" viewBox="0 0 440 186" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="210" viewBox="0 0 442 210" fill="none">
   <defs>
     <style>
-      .p-tag { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.8px; fill: #72F5C8; }
-      .p-title { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 22px; font-weight: 800; letter-spacing: -0.4px; fill: #E6E0E9; }
-      .p-desc { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 13.5px; font-weight: 500; fill: #CAC4D0; }
+      .p-tag { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 800; letter-spacing: 0.9px; fill: #76F7C8; }
+      .p-title { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 26px; font-weight: 800; letter-spacing: -0.6px; fill: #ECE6F2; }
+      .p-desc { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 13.5px; font-weight: 500; fill: #C9C2D4; }
       .chip-t { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; }
     </style>
   </defs>
 
-  <rect x="3" y="3" width="434" height="180" rx="30" fill="#1D1B20" stroke="#49454F" stroke-opacity="0.4" stroke-width="1.5"/>
+  <rect x="3" y="3" width="436" height="204" rx="34" fill="#1D1B22" stroke="#4A4458" stroke-opacity="0.4" stroke-width="1.5"/>
 
-  <!-- Expressive corner badge -->
-  <path d="M 406.50 46.00 L 406.54 46.65 L 406.67 47.31 L 406.87 47.98 L 407.15 48.69 L 407.49 49.44 L 407.88 50.22 L 408.30 51.06 L 408.75 51.95 L 409.21 52.89 L 409.66 53.88 L 410.07 54.92 L 410.45 56.00 L 410.77 57.10 L 411.01 58.23 L 411.17 59.38 L 411.22 60.51 L 411.18 61.63 L 411.02 62.72 L 410.74 63.77 L 410.34 64.75 L 409.83 65.66 L 409.21 66.48 L 408.48 67.21 L 407.66 67.83 L 406.75 68.34 L 405.77 68.74 L 404.72 69.02 L 403.63 69.18 L 402.51 69.22 L 401.38 69.17 L 400.23 69.01 L 399.10 68.77 L 398.00 68.45 L 396.92 68.07 L 395.88 67.66 L 394.89 67.21 L 393.95 66.75 L 393.06 66.30 L 392.22 65.88 L 391.44 65.49 L 390.69 65.15 L 389.98 64.87 L 389.31 64.67 L 388.65 64.54 L 388.00 64.50 L 387.35 64.54 L 386.69 64.67 L 386.02 64.87 L 385.31 65.15 L 384.56 65.49 L 383.78 65.88 L 382.94 66.30 L 382.05 66.75 L 381.11 67.21 L 380.12 67.66 L 379.08 68.07 L 378.00 68.45 L 376.90 68.77 L 375.77 69.01 L 374.62 69.17 L 373.49 69.22 L 372.37 69.18 L 371.28 69.02 L 370.23 68.74 L 369.25 68.34 L 368.34 67.83 L 367.52 67.21 L 366.79 66.48 L 366.17 65.66 L 365.66 64.75 L 365.26 63.77 L 364.98 62.72 L 364.82 61.63 L 364.78 60.51 L 364.83 59.38 L 364.99 58.23 L 365.23 57.10 L 365.55 56.00 L 365.93 54.92 L 366.34 53.88 L 366.79 52.89 L 367.25 51.95 L 367.70 51.06 L 368.12 50.22 L 368.51 49.44 L 368.85 48.69 L 369.13 47.98 L 369.33 47.31 L 369.46 46.65 L 369.50 46.00 L 369.46 45.35 L 369.33 44.69 L 369.13 44.02 L 368.85 43.31 L 368.51 42.56 L 368.12 41.78 L 367.70 40.94 L 367.25 40.05 L 366.79 39.11 L 366.34 38.12 L 365.93 37.08 L 365.55 36.00 L 365.23 34.90 L 364.99 33.77 L 364.83 32.62 L 364.78 31.49 L 364.82 30.37 L 364.98 29.28 L 365.26 28.23 L 365.66 27.25 L 366.17 26.34 L 366.79 25.52 L 367.52 24.79 L 368.34 24.17 L 369.25 23.66 L 370.23 23.26 L 371.28 22.98 L 372.37 22.82 L 373.49 22.78 L 374.62 22.83 L 375.77 22.99 L 376.90 23.23 L 378.00 23.55 L 379.08 23.93 L 380.12 24.34 L 381.11 24.79 L 382.05 25.25 L 382.94 25.70 L 383.78 26.12 L 384.56 26.51 L 385.31 26.85 L 386.02 27.13 L 386.69 27.33 L 387.35 27.46 L 388.00 27.50 L 388.65 27.46 L 389.31 27.33 L 389.98 27.13 L 390.69 26.85 L 391.44 26.51 L 392.22 26.12 L 393.06 25.70 L 393.95 25.25 L 394.89 24.79 L 395.88 24.34 L 396.92 23.93 L 398.00 23.55 L 399.10 23.23 L 400.23 22.99 L 401.38 22.83 L 402.51 22.78 L 403.63 22.82 L 404.72 22.98 L 405.77 23.26 L 406.75 23.66 L 407.66 24.17 L 408.48 24.79 L 409.21 25.52 L 409.83 26.34 L 410.34 27.25 L 410.74 28.23 L 411.02 29.28 L 411.18 30.37 L 411.22 31.49 L 411.17 32.62 L 411.01 33.77 L 410.77 34.90 L 410.45 36.00 L 410.07 37.08 L 409.66 38.12 L 409.21 39.11 L 408.75 40.05 L 408.30 40.94 L 407.88 41.78 L 407.49 42.56 L 407.15 43.31 L 406.87 44.02 L 406.67 44.69 L 406.54 45.35 Z" fill="#00513F"/>
-  <path d="M383 51 L393 41 M385 41 L393 41 L393 49" stroke="#72F5C8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Top-right expressive reroll clover + M3 FAB -->
+  <g transform="translate(340, 48)">
+    <path d="M 17.50 0.00 L 17.53 0.61 L 17.63 1.23 L 17.79 1.87 L 18.01 2.53 L 18.27 3.22 L 18.57 3.95 L 18.90 4.71 L 19.25 5.52 L 19.60 6.37 L 19.94 7.26 L 20.25 8.18 L 20.53 9.14 L 20.75 10.12 L 20.91 11.12 L 21.00 12.12 L 21.01 13.13 L 20.92 14.11 L 20.74 15.07 L 20.47 15.99 L 20.09 16.86 L 19.62 17.67 L 19.05 18.40 L 18.40 19.05 L 17.67 19.62 L 16.86 20.09 L 15.99 20.47 L 15.07 20.74 L 14.11 20.92 L 13.13 21.01 L 12.13 21.00 L 11.12 20.91 L 10.12 20.75 L 9.14 20.53 L 8.18 20.25 L 7.26 19.94 L 6.37 19.60 L 5.52 19.25 L 4.71 18.90 L 3.95 18.57 L 3.22 18.27 L 2.53 18.01 L 1.87 17.79 L 1.23 17.63 L 0.61 17.53 L 0.00 17.50 L -0.61 17.53 L -1.23 17.63 L -1.87 17.79 L -2.53 18.01 L -3.22 18.27 L -3.95 18.57 L -4.71 18.90 L -5.52 19.25 L -6.37 19.60 L -7.26 19.94 L -8.18 20.25 L -9.14 20.53 L -10.12 20.75 L -11.12 20.91 L -12.12 21.00 L -13.13 21.01 L -14.11 20.92 L -15.07 20.74 L -15.99 20.47 L -16.86 20.09 L -17.67 19.62 L -18.40 19.05 L -19.05 18.40 L -19.62 17.67 L -20.09 16.86 L -20.47 15.99 L -20.74 15.07 L -20.92 14.11 L -21.01 13.13 L -21.00 12.12 L -20.91 11.12 L -20.75 10.12 L -20.53 9.14 L -20.25 8.18 L -19.94 7.26 L -19.60 6.37 L -19.25 5.52 L -18.90 4.71 L -18.57 3.95 L -18.27 3.22 L -18.01 2.53 L -17.79 1.87 L -17.63 1.23 L -17.53 0.61 L -17.50 0.00 L -17.53 -0.61 L -17.63 -1.23 L -17.79 -1.87 L -18.01 -2.53 L -18.27 -3.22 L -18.57 -3.95 L -18.90 -4.71 L -19.25 -5.52 L -19.60 -6.37 L -19.94 -7.26 L -20.25 -8.18 L -20.53 -9.14 L -20.75 -10.12 L -20.91 -11.12 L -21.00 -12.13 L -21.01 -13.13 L -20.92 -14.11 L -20.74 -15.07 L -20.47 -15.99 L -20.09 -16.86 L -19.62 -17.67 L -19.05 -18.40 L -18.40 -19.05 L -17.67 -19.62 L -16.86 -20.09 L -15.99 -20.47 L -15.07 -20.74 L -14.11 -20.92 L -13.13 -21.01 L -12.13 -21.00 L -11.12 -20.91 L -10.12 -20.75 L -9.14 -20.53 L -8.18 -20.25 L -7.26 -19.94 L -6.37 -19.60 L -5.52 -19.25 L -4.71 -18.90 L -3.95 -18.57 L -3.22 -18.27 L -2.53 -18.01 L -1.87 -17.79 L -1.23 -17.63 L -0.61 -17.53 L -0.00 -17.50 L 0.61 -17.53 L 1.23 -17.63 L 1.87 -17.79 L 2.53 -18.01 L 3.22 -18.27 L 3.95 -18.57 L 4.71 -18.90 L 5.52 -19.25 L 6.37 -19.60 L 7.26 -19.94 L 8.18 -20.25 L 9.14 -20.53 L 10.12 -20.75 L 11.12 -20.91 L 12.13 -21.00 L 13.13 -21.01 L 14.11 -20.92 L 15.07 -20.74 L 15.99 -20.47 L 16.86 -20.09 L 17.67 -19.62 L 18.40 -19.05 L 19.05 -18.40 L 19.62 -17.67 L 20.09 -16.86 L 20.47 -15.99 L 20.74 -15.07 L 20.92 -14.11 L 21.01 -13.13 L 21.00 -12.13 L 20.91 -11.12 L 20.75 -10.12 L 20.53 -9.14 L 20.25 -8.18 L 19.94 -7.26 L 19.60 -6.37 L 19.25 -5.52 L 18.90 -4.71 L 18.57 -3.95 L 18.27 -3.22 L 18.01 -2.53 L 17.79 -1.87 L 17.63 -1.23 L 17.53 -0.61 Z" fill="#0F5140"/>
+    <!-- Reroll circular arrow glyph -->
+    <path d="M-7 -2 A8 8 0 1 1 -5 6" stroke="#76F7C8" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+    <path d="M-9 -6 L-7 -1 L-2 -3" stroke="#76F7C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
 
-  <text x="26" y="38" class="p-tag">MINECRAFT · FABRIC MOD</text>
-  <text x="26" y="68" class="p-title">Reroll Trades Plus</text>
-  <text x="26" y="98" class="p-desc">Удобная кнопка реролла торгов жителей</text>
-  <text x="26" y="118" class="p-desc">для Minecraft (Fabric) без лишней рутины.</text>
+  <circle cx="394" cy="48" r="22" fill="#76F7C8"/>
+  <path d="M388 54 L400 42 M391 42 L400 42 L400 51" stroke="#00382B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <rect x="26" y="138" width="98" height="26" rx="13" fill="#00513F"/>
-  <text x="75.0" y="155" text-anchor="middle" class="chip-t" fill="#9FFFE0">Minecraft</text>
-  <rect x="132" y="138" width="74" height="26" rx="13" fill="#00513F"/>
-  <text x="169.0" y="155" text-anchor="middle" class="chip-t" fill="#9FFFE0">Fabric</text>
-  <rect x="214" y="138" width="68" height="26" rx="13" fill="#00513F"/>
-  <text x="248.0" y="155" text-anchor="middle" class="chip-t" fill="#9FFFE0">Java</text>
+  <text x="28" y="40" class="p-tag">MINECRAFT · FABRIC MOD</text>
+  <text x="28" y="76" class="p-title">Reroll Trades Plus</text>
+  <text x="28" y="108" class="p-desc">Удобная кнопка реролла торгов жителей</text>
+  <text x="28" y="128" class="p-desc">прямо в окне торговли — без бесконечного</text>
+  <text x="28" y="148" class="p-desc">ломания и перестановки кафедры.</text>
+
+  <rect x="28" y="164" width="90" height="26" rx="13" fill="#0F5140"/>
+  <text x="73" y="181" text-anchor="middle" class="chip-t" fill="#A8FFE0">Minecraft</text>
+  <rect x="126" y="164" width="72" height="26" rx="13" fill="#0F5140"/>
+  <text x="162" y="181" text-anchor="middle" class="chip-t" fill="#A8FFE0">Fabric</text>
+  <rect x="206" y="164" width="66" height="26" rx="13" fill="#544314"/>
+  <text x="239" y="181" text-anchor="middle" class="chip-t" fill="#FFE9A8">Java</text>
 </svg>
