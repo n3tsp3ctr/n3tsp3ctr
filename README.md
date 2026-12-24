@@ -1,79 +1,59 @@
 <div align="center">
 
-<!-- HERO BENTO (Material 3 Expressive — Auto Dark/Light) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="n3tsp3ctr — Android & Minecraft Mod Developer" src="./assets/hero-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img alt="n3tsp3ctr — Android & Minecraft Mod Developer" src="./assets/header-dark.svg" width="100%">
 </picture>
-
-<br/>
-
-<!-- ASYMMETRIC FOCUS BENTO (Android M3E UI + Minecraft 3D Block) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/focus-light.svg">
-  <img alt="Android Apps & Minecraft Mods" src="./assets/focus-dark.svg" width="100%">
-</picture>
-
-<br/>
-
-<!-- TECH STACK & TOOLS -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
-  <img alt="Tech Stack: Kotlin, Python, C#, Lua, JS, HTML, CSS, C++" src="./assets/stack-dark.svg" width="100%">
-</picture>
-
-<br/>
-
-<!-- FEATURED PROJECTS (Clickable Cards with Expressive FABs) -->
-<p align="center">
-  <a href="https://github.com/n3tsp3ctr/yam-auralis">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-auralis-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/project-auralis-light.svg">
-      <img alt="Auralis — Android Material 3 Expressive" src="./assets/project-auralis-dark.svg" width="49.2%">
-    </picture>
-  </a>
-  <a href="https://github.com/n3tsp3ctr/reroll-trades-plus">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-reroll-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/project-reroll-light.svg">
-      <img alt="Reroll Trades Plus — Minecraft Fabric Mod" src="./assets/project-reroll-dark.svg" width="49.2%">
-    </picture>
-  </a>
-</p>
-
-<!-- GITHUB STREAK STATS (Material 3 Expressive Palette) -->
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://streak-stats.demolab.com?user=n3tsp3ctr&background=1D1B22&border=4A4458&stroke=4A4458&ring=D0BCFF&fire=FFB3A7&currStreakNum=ECE6F2&sideNums=ECE6F2&currStreakLabel=D0BCFF&sideLabels=C9C2D4&dates=938F99&border_radius=28&locale=ru"
-  >
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://streak-stats.demolab.com?user=n3tsp3ctr&background=F4EEF9&border=C9C0D6&stroke=C9C0D6&ring=6750A4&fire=A43D30&currStreakNum=1D1B22&sideNums=1D1B22&currStreakLabel=6750A4&sideLabels=49454F&dates=79747E&border_radius=28&locale=ru"
-  >
-  <img
-    alt="GitHub Streak"
-    src="https://streak-stats.demolab.com?user=n3tsp3ctr&background=1D1B22&border=4A4458&stroke=4A4458&ring=D0BCFF&fire=FFB3A7&currStreakNum=ECE6F2&sideNums=ECE6F2&currStreakLabel=D0BCFF&sideLabels=C9C2D4&dates=938F99&border_radius=28&locale=ru"
-    width="58%"
-  >
-</picture>
-
-<br/><br/>
-
-<!-- EXPRESSIVE WAVY FOOTER -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
-  <img alt="Crafted in Material 3 Expressive" src="./assets/footer-dark.svg" width="100%">
-</picture>
-
-<!--
-  КОНТАКТЫ
-  Добавим сюда красивые Material 3 pill-кнопки, когда будешь готов поделиться ссылками.
--->
 
 </div>
+
+### Обо мне
+
+Разрабатываю **Android-приложения** с дизайном **Material 3 Expressive** (и любые другие утилиты/клиенты), а также **моды для Minecraft**.  
+Ценю чистый интерфейс, плавную физику и решения, которые реально экономят время.
+
+### Стек
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin,py,cs,lua,js,html,css,cpp&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kotlin,py,cs,lua,js,html,css,cpp&theme=light">
+    <img alt="Kotlin, Python, C#, Lua, JavaScript, HTML, CSS, C++" src="https://skillicons.dev/icons?i=kotlin,py,cs,lua,js,html,css,cpp&theme=dark">
+  </picture>
+  <br/>
+  <sub>Kotlin · Python · C# · Lua · JavaScript · HTML · CSS · совсем чуть-чуть C++</sub>
+</div>
+
+### Проекты
+
+| Проект | Описание | Стек |
+| :--- | :--- | :--- |
+| [**Auralis**](https://github.com/n3tsp3ctr/yam-auralis) | Альтернативный клиент Яндекс Музыки под Android в стиле Material 3 Expressive | `Kotlin` `Jetpack Compose` |
+| [**Reroll Trades Plus**](https://github.com/n3tsp3ctr/reroll-trades-plus) | Кнопка реролла торгов жителей для Minecraft (Fabric) | `Java` `Fabric` |
+
+### Статистика
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=n3tsp3ctr&show_icons=true&locale=ru&bg_color=16141C&border_color=383346&title_color=D0BCFF&text_color=F2ECF9&icon_color=D0BCFF&border_radius=16">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=n3tsp3ctr&show_icons=true&locale=ru&bg_color=F6F0FA&border_color=DDD4EA&title_color=6750A4&text_color=1D1B22&icon_color=6750A4&border_radius=16">
+    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=n3tsp3ctr&show_icons=true&locale=ru&bg_color=16141C&border_color=383346&title_color=D0BCFF&text_color=F2ECF9&icon_color=D0BCFF&border_radius=16" height="165">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=n3tsp3ctr&layout=compact&locale=ru&bg_color=16141C&border_color=383346&title_color=D0BCFF&text_color=F2ECF9&border_radius=16">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=n3tsp3ctr&layout=compact&locale=ru&bg_color=F6F0FA&border_color=DDD4EA&title_color=6750A4&text_color=1D1B22&border_radius=16">
+    <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=n3tsp3ctr&layout=compact&locale=ru&bg_color=16141C&border_color=383346&title_color=D0BCFF&text_color=F2ECF9&border_radius=16" height="165">
+  </picture>
+  <br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=n3tsp3ctr&locale=ru&background=16141C&border=383346&stroke=383346&ring=D0BCFF&fire=D0BCFF&currStreakNum=F2ECF9&sideNums=F2ECF9&currStreakLabel=D0BCFF&sideLabels=BDB6C9&dates=8E8899&border_radius=16">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=n3tsp3ctr&locale=ru&background=F6F0FA&border=DDD4EA&stroke=DDD4EA&ring=6750A4&fire=6750A4&currStreakNum=1D1B22&sideNums=1D1B22&currStreakLabel=6750A4&sideLabels=534D5E&dates=79747E&border_radius=16">
+    <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=n3tsp3ctr&locale=ru&background=16141C&border=383346&stroke=383346&ring=D0BCFF&fire=D0BCFF&currStreakNum=F2ECF9&sideNums=F2ECF9&currStreakLabel=D0BCFF&sideLabels=BDB6C9&dates=8E8899&border_radius=16" height="165">
+  </picture>
+</div>
+
+<!--
+### Контакты
+Добавим позже, когда будут готовы ссылки.
+-->
