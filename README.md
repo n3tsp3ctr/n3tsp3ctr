@@ -17,9 +17,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin,py,cs,lua,js,html,css,cpp&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kotlin,py,cs,lua,js,html,css,cpp&theme=light">
-    <img alt="Kotlin, Python, C#, Lua, JavaScript, HTML, CSS, C++" src="https://skillicons.dev/icons?i=kotlin,py,cs,lua,js,html,css,cpp&theme=dark">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin%2Cpy%2Ccs%2Clua%2Cjs%2Chtml%2Ccss%2Ccpp&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kotlin%2Cpy%2Ccs%2Clua%2Cjs%2Chtml%2Ccss%2Ccpp&theme=light">
+    <img alt="Kotlin, Python, C#, Lua, JavaScript, HTML, CSS, C++" src="https://skillicons.dev/icons?i=kotlin%2Cpy%2Ccs%2Clua%2Cjs%2Chtml%2Ccss%2Ccpp&theme=dark">
   </picture>
   <br/>
   <sub>Kotlin · Python · C# · Lua · JavaScript · HTML · CSS · совсем чуть-чуть C++</sub>
@@ -29,21 +29,21 @@
 
 | Проект | Описание | Стек |
 | :--- | :--- | :--- |
-| [**Auralis**](https://github.com/n3tsp3ctr/yam-auralis) | Альтернативный клиент Яндекс Музыки под Android в стиле Material 3 Expressive | `Kotlin` `Jetpack Compose` |
-| [**Reroll Trades Plus**](https://github.com/n3tsp3ctr/reroll-trades-plus) | Кнопка реролла торгов жителей для Minecraft (Fabric) | `Java` `Fabric` |
+| [**Auralis**](https://github.com/n3tsp3ctr/yam-auralis) | Альтернативный клиент Яндекс Музыки под Android в стиле Material 3 Expressive | `Kotlin` `Compose` |
+| [**Reroll&nbsp;Trades&nbsp;Plus**](https://github.com/n3tsp3ctr/reroll-trades-plus) | Кнопка реролла торгов жителей для Minecraft (Fabric) | `Java` `Fabric` |
 
 ### Статистика
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=n3tsp3ctr&show_icons=true&locale=ru&bg_color=16141C&border_color=383346&title_color=D0BCFF&text_color=F2ECF9&icon_color=D0BCFF&border_radius=16">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=n3tsp3ctr&show_icons=true&locale=ru&bg_color=F6F0FA&border_color=DDD4EA&title_color=6750A4&text_color=1D1B22&icon_color=6750A4&border_radius=16">
-    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=n3tsp3ctr&show_icons=true&locale=ru&bg_color=16141C&border_color=383346&title_color=D0BCFF&text_color=F2ECF9&icon_color=D0BCFF&border_radius=16" height="165">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=n3tsp3ctr&show_icons=true&locale=ru&custom_title=%D0%A1%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20GitHub&bg_color=16141C&border_color=383346&title_color=D0BCFF&text_color=F2ECF9&icon_color=D0BCFF&border_radius=16">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=n3tsp3ctr&show_icons=true&locale=ru&custom_title=%D0%A1%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20GitHub&bg_color=F6F0FA&border_color=DDD4EA&title_color=6750A4&text_color=1D1B22&icon_color=6750A4&border_radius=16">
+    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=n3tsp3ctr&show_icons=true&locale=ru&custom_title=%D0%A1%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20GitHub&bg_color=16141C&border_color=383346&title_color=D0BCFF&text_color=F2ECF9&icon_color=D0BCFF&border_radius=16" height="165">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=n3tsp3ctr&layout=compact&locale=ru&bg_color=16141C&border_color=383346&title_color=D0BCFF&text_color=F2ECF9&border_radius=16">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=n3tsp3ctr&layout=compact&locale=ru&bg_color=F6F0FA&border_color=DDD4EA&title_color=6750A4&text_color=1D1B22&border_radius=16">
-    <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=n3tsp3ctr&layout=compact&locale=ru&bg_color=16141C&border_color=383346&title_color=D0BCFF&text_color=F2ECF9&border_radius=16" height="165">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=n3tsp3ctr&layout=compact&locale=ru&custom_title=%D0%A2%D0%BE%D0%BF%20%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%B2&card_width=320&bg_color=16141C&border_color=383346&title_color=D0BCFF&text_color=F2ECF9&border_radius=16">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=n3tsp3ctr&layout=compact&locale=ru&custom_title=%D0%A2%D0%BE%D0%BF%20%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%B2&card_width=320&bg_color=F6F0FA&border_color=DDD4EA&title_color=6750A4&text_color=1D1B22&border_radius=16">
+    <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=n3tsp3ctr&layout=compact&locale=ru&custom_title=%D0%A2%D0%BE%D0%BF%20%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%B2&card_width=320&bg_color=16141C&border_color=383346&title_color=D0BCFF&text_color=F2ECF9&border_radius=16" height="165">
   </picture>
   <br/>
   <picture>
