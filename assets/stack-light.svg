@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="222" viewBox="0 0 900 222" fill="none">
+  <defs>
+    <style>
+      .sec-kicker { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.9px; fill: #6750A4; }
+      .sec-sub { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 500; fill: #49454F; }
+      .lang-name { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 16px; font-weight: 700; }
+      .lang-sub { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 500; }
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="892" height="214" rx="34" fill="#F3EDF7" stroke="#CAC4D0" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <text x="32" y="38" class="sec-kicker">TECH STACK</text>
+  <text x="122" y="38" class="sec-sub">· Языки, на которых пишу</text>
+
+  <g transform="translate(28, 58)">
+    <rect x="0" y="0" width="200" height="62" rx="22" fill="#EADDFF"/>
+    <circle cx="24" cy="31" r="6" fill="#6750A4"/>
+    <text x="42" y="29" class="lang-name" fill="#21005D">Kotlin</text>
+    <text x="42" y="47" class="lang-sub" fill="#21005D" opacity="0.78">Android · Compose</text>
+  </g>
+  <g transform="translate(242, 58)">
+    <rect x="0" y="0" width="200" height="62" rx="22" fill="#B7F3DF"/>
+    <circle cx="24" cy="31" r="6" fill="#006B58"/>
+    <text x="42" y="29" class="lang-name" fill="#002019">Python</text>
+    <text x="42" y="47" class="lang-sub" fill="#002019" opacity="0.78">Scripts · Backend</text>
+  </g>
+  <g transform="translate(456, 58)">
+    <rect x="0" y="0" width="200" height="62" rx="22" fill="#FFDAD5"/>
+    <circle cx="24" cy="31" r="6" fill="#9C4235"/>
+    <text x="42" y="29" class="lang-name" fill="#410002">C#</text>
+    <text x="42" y="47" class="lang-sub" fill="#410002" opacity="0.78">Apps · Tools</text>
+  </g>
+  <g transform="translate(670, 58)">
+    <rect x="0" y="0" width="200" height="62" rx="22" fill="#EADDFF"/>
+    <circle cx="24" cy="31" r="6" fill="#6750A4"/>
+    <text x="42" y="29" class="lang-name" fill="#21005D">Lua</text>
+    <text x="42" y="47" class="lang-sub" fill="#21005D" opacity="0.78">Scripting · Mods</text>
+  </g>
+  <g transform="translate(28, 134)">
+    <rect x="0" y="0" width="200" height="62" rx="22" fill="#B7F3DF"/>
+    <circle cx="24" cy="31" r="6" fill="#006B58"/>
+    <text x="42" y="29" class="lang-name" fill="#002019">JavaScript</text>
+    <text x="42" y="47" class="lang-sub" fill="#002019" opacity="0.78">Web · Logic</text>
+  </g>
+  <g transform="translate(242, 134)">
+    <rect x="0" y="0" width="200" height="62" rx="22" fill="#FFDAD5"/>
+    <circle cx="24" cy="31" r="6" fill="#9C4235"/>
+    <text x="42" y="29" class="lang-name" fill="#410002">HTML</text>
+    <text x="42" y="47" class="lang-sub" fill="#410002" opacity="0.78">Markup</text>
+  </g>
+  <g transform="translate(456, 134)">
+    <rect x="0" y="0" width="200" height="62" rx="22" fill="#EADDFF"/>
+    <circle cx="24" cy="31" r="6" fill="#6750A4"/>
+    <text x="42" y="29" class="lang-name" fill="#21005D">CSS</text>
+    <text x="42" y="47" class="lang-sub" fill="#21005D" opacity="0.78">Styling</text>
+  </g>
+  <g transform="translate(670, 134)">
+    <rect x="0" y="0" width="200" height="62" rx="22" fill="#E6E0E9"/>
+    <circle cx="24" cy="31" r="6" fill="#49454F"/>
+    <text x="42" y="29" class="lang-name" fill="#1D1B20">C++</text>
+    <text x="42" y="47" class="lang-sub" fill="#1D1B20" opacity="0.78">немного</text>
+  </g>
+</svg>
