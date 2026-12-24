@@ -76,7 +76,7 @@ def build_header(mode):
     c = THEMES[mode]
     cookie = make_scallop_path(0, 0, 74, 8.8, lobes=12)
     clover = make_clover_path(0, 0, 34, 7.8, lobes=4)
-    wave = make_wave_path(0, 0, 312, amp=3.1, period=26.0, steps=120)
+    wave = make_wave_path(0, 0, 338, amp=3.1, period=26.0, steps=130)
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="226" viewBox="0 0 900 226" fill="none">
   <defs>
@@ -84,7 +84,7 @@ def build_header(mode):
       <rect x="2" y="2" width="896" height="222" rx="34"/>
     </clipPath>
     <clipPath id="wave-clip">
-      <rect x="52" y="132" width="260" height="16"/>
+      <rect x="52" y="132" width="274" height="16"/>
     </clipPath>
     <radialGradient id="glow" cx="80%" cy="48%" r="50%">
       <stop offset="0%" stop-color="{c["primary"]}" stop-opacity="0.22"/>
