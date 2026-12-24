@@ -76,7 +76,7 @@ def build_header(mode):
     c = THEMES[mode]
     cookie = make_scallop_path(0, 0, 74, 8.8, lobes=12)
     clover = make_clover_path(0, 0, 34, 7.8, lobes=4)
-    wave = make_wave_path(0, 0, 338, amp=3.1, period=26.0, steps=130)
+    wave = make_wave_path(0, 0, 312, amp=3.1, period=26.0, steps=120)
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="226" viewBox="0 0 900 226" fill="none">
   <defs>
@@ -84,7 +84,7 @@ def build_header(mode):
       <rect x="2" y="2" width="896" height="222" rx="34"/>
     </clipPath>
     <clipPath id="wave-clip">
-      <rect x="52" y="132" width="274" height="16"/>
+      <rect x="52" y="132" width="256" height="16"/>
     </clipPath>
     <radialGradient id="glow" cx="80%" cy="48%" r="50%">
       <stop offset="0%" stop-color="{c["primary"]}" stop-opacity="0.22"/>
@@ -292,7 +292,7 @@ def main():
         "top_langs": [("Kotlin", 85.4), ("Java", 14.6)],
     }
     for mode in ("dark", "light"):
-        with open(os.path.join(OUT_DIR, f"header-{mode}.svg"), "w", encoding="utf-8") as f:
+        with open(os.path.join(OUT_DIR, f"header-m3-{mode}.svg"), "w", encoding="utf-8") as f:
             f.write(build_header(mode))
         with open(os.path.join(OUT_DIR, f"footer-{mode}.svg"), "w", encoding="utf-8") as f:
             f.write(build_footer(mode, stats))
