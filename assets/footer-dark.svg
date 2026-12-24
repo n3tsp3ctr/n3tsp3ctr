@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="184" viewBox="0 0 900 184" fill="none">
+  <defs>
+    <clipPath id="footer-clip">
+      <rect x="2" y="2" width="896" height="180" rx="34"/>
+    </clipPath>
+    <radialGradient id="fglow" cx="50%" cy="100%" r="65%">
+      <stop offset="0%" stop-color="#D0BCFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#16141C" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .kicker { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 10.5px; font-weight: 800; letter-spacing: 1px; fill: #D0BCFF; }
+      .num { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 28px; font-weight: 800; letter-spacing: -0.8px; fill: #F2ECF9; }
+      .ring-num { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 24px; font-weight: 800; fill: #F2ECF9; }
+      .lbl { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 12.5px; font-weight: 600; fill: #BDB6C9; }
+      .sub { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 500; fill: #BDB6C9; }
+      .lang { font-family: 'Google Sans', 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 13.5px; font-weight: 700; fill: #F2ECF9; }
+      .pct { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace; font-size: 12.5px; font-weight: 700; fill: #BDB6C9; }
+    </style>
+  </defs>
+
+  <!-- Outer M3E Card (matches Header 1:1) -->
+  <rect x="2" y="2" width="896" height="180" rx="34" fill="#16141C" stroke="#383346" stroke-width="1.5"/>
+  <g clip-path="url(#footer-clip)">
+    <rect x="2" y="2" width="896" height="180" fill="url(#fglow)"/>
+  </g>
+
+  <!-- TILE 1: СТАТИСТИКА (Только звёзды и коммиты) -->
+  <rect x="18" y="18" width="278" height="148" rx="24" fill="#201D2A"/>
+  <text x="38" y="44" class="kicker">СТАТИСТИКА</text>
+
+  <!-- Stars pill -->
+  <g transform="translate(38, 58)">
+    <rect x="0" y="0" width="114" height="88" rx="20" fill="#3F2D6E" opacity="0.65"/>
+    <!-- Star glyph -->
+    <path d="M22 16 L24.2 20.8 L29.5 21.4 L25.5 25 L26.6 30.2 L22 27.6 L17.4 30.2 L18.5 25 L14.5 21.4 L19.8 20.8 Z" fill="#D0BCFF"/>
+    <text x="36" y="28" class="lbl">Звёзды</text>
+    <text x="16" y="70" class="num">2</text>
+  </g>
+
+  <!-- Commits pill -->
+  <g transform="translate(162, 58)">
+    <rect x="0" y="0" width="114" height="88" rx="20" fill="#3F2D6E" opacity="0.65"/>
+    <!-- Commit glyph -->
+    <circle cx="21" cy="24" r="4.2" stroke="#D0BCFF" stroke-width="2.2" fill="none"/>
+    <line x1="12" y1="24" x2="16.8" y2="24" stroke="#D0BCFF" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="25.2" y1="24" x2="30" y2="24" stroke="#D0BCFF" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="36" y="28" class="lbl">Коммиты</text>
+    <text x="16" y="70" class="num">24</text>
+  </g>
+
+  <!-- TILE 2: СЕРИЯ КОММИТОВ (Streak Ring) -->
+  <rect x="310" y="18" width="260" height="148" rx="24" fill="#201D2A"/>
+  <text x="440" y="44" text-anchor="middle" class="kicker">СЕРИЯ КОММИТОВ</text>
+
+  <g transform="translate(440, 94)">
+    <!-- Track ring -->
+    <circle cx="0" cy="0" r="32" stroke="#322D40" stroke-width="6.5" fill="none"/>
+    <!-- Active M3E arc -->
+    <circle cx="0" cy="0" r="32" stroke="#D0BCFF" stroke-width="6.5" stroke-linecap="round" fill="none"
+            stroke-dasharray="201.1 0.0" transform="rotate(-90)"/>
+    <!-- Flame dot at top -->
+    <circle cx="0" cy="-32" r="5" fill="#EFB8C8"/>
+    <text x="0" y="8" text-anchor="middle" class="ring-num">2</text>
+  </g>
+  <text x="440" y="150" text-anchor="middle" class="sub">Рекорд: 2 дн.</text>
+
+  <!-- TILE 3: ТОП ЯЗЫКОВ -->
+  <rect x="584" y="18" width="298" height="148" rx="24" fill="#201D2A"/>
+  <text x="604" y="44" class="kicker">ТОП ЯЗЫКОВ</text>
+
+  <!-- Expressive Segmented Progress Bar -->
+  <g transform="translate(604, 66)">
+    <rect x="0" y="0" width="217" height="16" rx="8" fill="#D0BCFF"/>
+    <rect x="223" y="0" width="35" height="16" rx="8" fill="#EFB8C8"/>
+  </g>
+
+  <!-- Language legend pills -->
+  <g transform="translate(604, 102)">
+    <rect x="0" y="0" width="124" height="44" rx="16" fill="#3F2D6E" opacity="0.55"/>
+    <circle cx="16" cy="22" r="5" fill="#D0BCFF"/>
+    <text x="29" y="20" class="lang">Kotlin</text>
+    <text x="29" y="36" class="pct">85.4%</text>
+
+    <rect x="134" y="0" width="124" height="44" rx="16" fill="#3F2D6E" opacity="0.4"/>
+    <circle cx="150" cy="22" r="5" fill="#EFB8C8"/>
+    <text x="163" y="20" class="lang">Java</text>
+    <text x="163" y="36" class="pct">14.6%</text>
+  </g>
+</svg>
